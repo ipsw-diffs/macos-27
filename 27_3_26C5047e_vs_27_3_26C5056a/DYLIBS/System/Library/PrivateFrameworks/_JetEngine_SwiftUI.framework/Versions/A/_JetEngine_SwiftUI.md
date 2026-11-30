@@ -1,0 +1,60 @@
+## _JetEngine_SwiftUI
+
+> `/System/Library/PrivateFrameworks/_JetEngine_SwiftUI.framework/Versions/A/_JetEngine_SwiftUI`
+
+```diff
+
+-10.2.16.0.0
+-  __TEXT.__text: 0x156cd8
++10.2.17.0.0
++  __TEXT.__text: 0x157748
+   __TEXT.__objc_methlist: 0x120
+   __TEXT.__const: 0x10c28
+   __TEXT.__constg_swiftt: 0xa840
+
+   __TEXT.__swift5_assocty: 0x1840
+   __TEXT.__swift5_proto: 0x5c4
+   __TEXT.__swift5_types: 0x568
+-  __TEXT.__swift5_capture: 0x34f0
++  __TEXT.__swift5_capture: 0x3510
+   __TEXT.__cstring: 0x3da1
+   __TEXT.__swift5_protos: 0x44
+   __TEXT.__oslogstring: 0xdc
+
+   __TEXT.__swift_as_cont: 0x234
+   __TEXT.__swift5_mpenum: 0x8c
+   __TEXT.__swift_as_ret: 0x11c
+-  __TEXT.__unwind_info: 0x5ce0
++  __TEXT.__unwind_info: 0x5ce8
+   __TEXT.__eh_frame: 0x4748
+   __TEXT.__objc_stubs: 0x0
+   __TEXT.__auth_stubs: 0x0
+
+   __DATA_CONST.__objc_imageinfo: 0x8
+   __DATA_CONST.__objc_selrefs: 0x2c8
+   __DATA_CONST.__got: 0x1390
+-  __AUTH_CONST.__const: 0xb680
++  __AUTH_CONST.__const: 0xb6a8
+   __AUTH_CONST.__objc_const: 0x18f0
+-  __AUTH_CONST.__auth_got: 0x2a88
++  __AUTH_CONST.__auth_got: 0x2a90
+   __AUTH.__objc_data: 0x228
+   __AUTH.__data: 0xaa0
+   __DATA.__data: 0x2940
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  Functions: 6928
+-  Symbols:   3001
++  Functions: 6931
++  Symbols:   3002
+   CStrings:  310
+ 
+Symbols:
++ _get_witness_table 7SwiftUI4ViewRzlAA14GeometryReaderVyADyAaBPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQOyAA15ModifiedContentVyAMyAMyAMyAMyAA6VStackVyAA05TupleL0VyAA6SpacerV_AMyAMyAA012_ConditionalL0Vy011_JetEngine_aB0021_CompatibilityLoadingcL033_1E847E3033C04987CB052F7D2EEAC0D0LLVyxGAYyAA4TextVGGAA14_OpacityEffectVGAA19_BackgroundModifierVyADyAMyAA5ColorVAA26_PreferenceWritingModifierVyAV01_tL9HeightKeyAXLLVGGGSgGGASQPGGAA16_FlexFrameLayoutVGA7_yAV01_l21UnavailableBackgroundC0VGGAA31AccessibilityAttachmentModifierVGA30_GAA25_PreferenceActionModifierVyA13_GG_Qo_GGAaBHPyHC
++ _symbolic _____ 7SwiftUI13GeometryProxyV
++ _symbolic _____yAAy_____y_____yAByAByAByABy_____y_____y______AByABy_____y_____yxGAGy_____GG_____G_____yAAyABy__________y_____GGGSgGGAEQPGG_____GANy_____GG_____GA3_G_____yAQGG_Qo_GG 7SwiftUI14GeometryReaderV AA4ViewPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQO AA15ModifiedContentV AA6VStackV AA05TupleL0V AA6SpacerV AA012_ConditionalL0V 011_JetEngine_aB0021_CompatibilityLoadingeL033_1E847E3033C04987CB052F7D2EEAC0D0LLV AA4TextV AA14_OpacityEffectV AA19_BackgroundModifierV AA5ColorV AA26_PreferenceWritingModifierV AV01_tL9HeightKeyAXLLV AA16_FlexFrameLayoutV AV01_l21UnavailableBackgroundE0V AA31AccessibilityAttachmentModifierV AA25_PreferenceActionModifierV
+- _get_witness_table 7SwiftUI4ViewRzlAA14GeometryReaderVyAaBPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQOyAA15ModifiedContentVyAMyAMyAMyAMyAA6VStackVyAA05TupleL0VyAA6SpacerV_AMyAMyAA012_ConditionalL0Vy011_JetEngine_aB0021_CompatibilityLoadingcL033_1E847E3033C04987CB052F7D2EEAC0D0LLVyxGAYyAA4TextVGGAA14_OpacityEffectVGAA19_BackgroundModifierVyADyAMyAA5ColorVAA26_PreferenceWritingModifierVyAV01_tL9HeightKeyAXLLVGGGSgGGASQPGGAA16_FlexFrameLayoutVGA7_yAV01_l21UnavailableBackgroundC0VGGAA31AccessibilityAttachmentModifierVGA30_GAA25_PreferenceActionModifierVyA13_GG_Qo_GAaBHPyHC
+- _symbolic _____y_____y_____yAByAByAByABy_____y_____y______AByABy_____y_____yxGAGy_____GG_____G_____yAAyABy__________y_____GGGSgGGAEQPGG_____GANy_____GG_____GA3_G_____yAQGG_Qo_G 7SwiftUI14GeometryReaderV AA4ViewPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQO AA15ModifiedContentV AA6VStackV AA05TupleL0V AA6SpacerV AA012_ConditionalL0V 011_JetEngine_aB0021_CompatibilityLoadingeL033_1E847E3033C04987CB052F7D2EEAC0D0LLV AA4TextV AA14_OpacityEffectV AA19_BackgroundModifierV AA5ColorV AA26_PreferenceWritingModifierV AV01_tL9HeightKeyAXLLV AA16_FlexFrameLayoutV AV01_l21UnavailableBackgroundE0V AA31AccessibilityAttachmentModifierV AA25_PreferenceActionModifierV
+```
