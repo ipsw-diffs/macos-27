@@ -24,7 +24,7 @@ jobs:
   discover:
     permissions:
       contents: read
-    uses: ipsw-diffs/catalog/.github/workflows/discover.yml@088a1cbe94897f292acf9b540f8f7b62e2953665
+    uses: ipsw-diffs/catalog/.github/workflows/discover.yml@fc639bd5bdd044e644ec32d84e7bcf82380f4b91
     with:
       policy-path: track.json
       manifests-dir: manifests
@@ -96,7 +96,7 @@ jobs:
       contents: write
       issues: write
       pull-requests: write
-    uses: ipsw-diffs/catalog/.github/workflows/generate.yml@088a1cbe94897f292acf9b540f8f7b62e2953665
+    uses: ipsw-diffs/catalog/.github/workflows/generate.yml@fc639bd5bdd044e644ec32d84e7bcf82380f4b91
     with:
       policy-path: track.json
       manifests-dir: manifests
