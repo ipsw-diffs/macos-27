@@ -1,0 +1,123 @@
+## filesystem — NEW (121)
+
+- `/System/Applications/FindMy.app/Contents/Resources/Localizable-HardwareFault.loctable`
+- `/System/Library/Assistant/FlowDelegatePlugins/WellnessFlowPlugin.bundle/Contents/Resources/Templates/dialog/wellness.catfamily/regionNotSupportedForMeds.cat/_params.cat.bin`
+- `/System/Library/Assistant/FlowDelegatePlugins/WellnessFlowPlugin.bundle/Contents/Resources/Templates/dialog/wellness.catfamily/regionNotSupportedForMeds.cat/de.cat.bin`
+- `/System/Library/Assistant/FlowDelegatePlugins/WellnessFlowPlugin.bundle/Contents/Resources/Templates/dialog/wellness.catfamily/regionNotSupportedForMeds.cat/en-au.cat.bin`
+- `/System/Library/Assistant/FlowDelegatePlugins/WellnessFlowPlugin.bundle/Contents/Resources/Templates/dialog/wellness.catfamily/regionNotSupportedForMeds.cat/en-ca.cat.bin`
+- `/System/Library/Assistant/FlowDelegatePlugins/WellnessFlowPlugin.bundle/Contents/Resources/Templates/dialog/wellness.catfamily/regionNotSupportedForMeds.cat/en-gb.cat.bin`
+- `/System/Library/Assistant/FlowDelegatePlugins/WellnessFlowPlugin.bundle/Contents/Resources/Templates/dialog/wellness.catfamily/regionNotSupportedForMeds.cat/en.cat.bin`
+- `/System/Library/Assistant/FlowDelegatePlugins/WellnessFlowPlugin.bundle/Contents/Resources/Templates/dialog/wellness.catfamily/regionNotSupportedForMeds.cat/es.cat.bin`
+- `/System/Library/Assistant/FlowDelegatePlugins/WellnessFlowPlugin.bundle/Contents/Resources/Templates/dialog/wellness.catfamily/regionNotSupportedForMeds.cat/he.cat.bin`
+- `/System/Library/Assistant/FlowDelegatePlugins/WellnessFlowPlugin.bundle/Contents/Resources/Templates/dialog/wellness.catfamily/regionNotSupportedForMeds.cat/id.cat.bin`
+- `/System/Library/Assistant/FlowDelegatePlugins/WellnessFlowPlugin.bundle/Contents/Resources/Templates/dialog/wellness.catfamily/regionNotSupportedForMeds.cat/it.cat.bin`
+- `/System/Library/Assistant/FlowDelegatePlugins/WellnessFlowPlugin.bundle/Contents/Resources/Templates/dialog/wellness.catfamily/regionNotSupportedForMeds.cat/nb.cat.bin`
+- `/System/Library/Assistant/FlowDelegatePlugins/WellnessFlowPlugin.bundle/Contents/Resources/Templates/dialog/wellness.catfamily/regionNotSupportedForMeds.cat/nl-be.cat.bin`
+- `/System/Library/Assistant/FlowDelegatePlugins/WellnessFlowPlugin.bundle/Contents/Resources/Templates/dialog/wellness.catfamily/regionNotSupportedForMeds.cat/pt.cat.bin`
+- `/System/Library/Assistant/FlowDelegatePlugins/WellnessFlowPlugin.bundle/Contents/Resources/Templates/dialog/wellness.catfamily/regionNotSupportedForMeds.cat/sv.cat.bin`
+- `/System/Library/Assistant/FlowDelegatePlugins/WellnessFlowPlugin.bundle/Contents/Resources/Templates/dialog/wellness.catfamily/regionNotSupportedForMeds.cat/vi.cat.bin`
+- `/System/Library/Assistant/FlowDelegatePlugins/WellnessFlowPlugin.bundle/Contents/Resources/Templates/dialog/wellness.catfamily/regionNotSupportedForMeds.cat/zh-tw.cat.bin`
+- `/System/Library/CoreServices/BluetoothUIService.app/Contents/Resources/Banner-PID-8215-Seed-mov/Banner-PID-8215-12-Loop.mov`
+- `/System/Library/CoreServices/BluetoothUIService.app/Contents/Resources/Banner-PID-8215-Seed-mov/Banner-PID-8215-13-Loop.mov`
+- `/System/Library/CoreServices/BluetoothUIService.app/Contents/Resources/Banner-PID-8223-Seed-mov/Banner-PID-8223-23-Loop.mov`
+- `/System/Library/CoreServices/BluetoothUIService.app/Contents/Resources/Banner-PID-8229-Seed-mov/Banner-PID-8229-5-Loop.mov`
+- `/System/Library/CoreServices/BluetoothUIService.app/Contents/Resources/Banner-PID-8229-Seed-mov/Banner-PID-8229-6-Loop.mov`
+- `/System/Library/CoreServices/BluetoothUIService.app/Contents/Resources/Banner-PID-8230-Seed-mov/Banner-PID-8230-6-Loop.mov`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/ar.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/ca.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/cs.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/da.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/de.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/el.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/es.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/fi.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/fr.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/he.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/hr.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/hu.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/id.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/it.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/ja.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/ko.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/ms.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/nl.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/no.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/pl.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/pt.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/pt_PT.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/ro.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/ru.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/sk.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/sv.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/th.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/tr.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/uk.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/vi.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/zh_CN.lproj/License.rtf`
+- `/System/Library/CoreServices/Install Command Line Developer Tools.app/Contents/Resources/zh_TW.lproj/License.rtf`
+- `/System/Library/CoreServices/Setup Assistant.app/Contents/Resources/bg.lproj/OSXSoftwareLicense.html`
+- `/System/Library/CoreServices/Setup Assistant.app/Contents/Resources/bg.lproj/OSXSoftwareLicense.rtf`
+- `/System/Library/CoreServices/Setup Assistant.app/Contents/Resources/kk.lproj/OSXSoftwareLicense.html`
+- `/System/Library/CoreServices/Setup Assistant.app/Contents/Resources/kk.lproj/OSXSoftwareLicense.rtf`
+- `/System/Library/CoreServices/Setup Assistant.app/Contents/Resources/lt.lproj/OSXSoftwareLicense.html`
+- `/System/Library/CoreServices/Setup Assistant.app/Contents/Resources/lt.lproj/OSXSoftwareLicense.rtf`
+- `/System/Library/CoreServices/Setup Assistant.app/Contents/Resources/sl.lproj/OSXSoftwareLicense.html`
+- `/System/Library/CoreServices/Setup Assistant.app/Contents/Resources/sl.lproj/OSXSoftwareLicense.rtf`
+- `/System/Library/FeatureFlags/Unified/Domain/AONSense.plist`
+- `/System/Library/FeatureFlags/Unified/Domain/AirPlay.plist`
+- `/System/Library/FeatureFlags/Unified/Domain/ExtensionKit.plist`
+- `/System/Library/FeatureFlags/Unified/Domain/PebblePlay.plist`
+- `/System/Library/FeatureFlags/Unified/Domain/UnifiedFeatureFlagsDemo.plist`
+- `/System/Library/FeatureFlags/Unified/Domain/Workout.plist`
+- `/System/Library/FeatureFlags/Unified/Domain/WritingTools.plist`
+- `/System/Library/PrivateFrameworks/CoreBluetoothUI.framework/Versions/A/Resources/AssetPaths-B515r.plist`
+- `/System/Library/PrivateFrameworks/CoreBluetoothUI.framework/Versions/A/Resources/AssetPaths-B518.plist`
+- `/System/Library/PrivateFrameworks/CoreBluetoothUI.framework/Versions/A/Resources/AssetPaths-Seed.plist`
+- `/System/Library/PrivateFrameworks/CoreBluetoothUI.framework/Versions/A/Resources/B515r-23-SilverRED.icns`
+- `/System/Library/PrivateFrameworks/CoreBluetoothUI.framework/Versions/A/Resources/B518-1-Black.icns`
+- `/System/Library/PrivateFrameworks/CoreBluetoothUI.framework/Versions/A/Resources/B518-2-Cashmere.icns`
+- `/System/Library/PrivateFrameworks/CoreBluetoothUI.framework/Versions/A/Resources/B518-3-Mint.icns`
+- `/System/Library/PrivateFrameworks/CoreBluetoothUI.framework/Versions/A/Resources/B518-4-Pink.icns`
+- `/System/Library/PrivateFrameworks/CoreBluetoothUI.framework/Versions/Current/Resources/AssetPaths-B515r.plist`
+- `/System/Library/PrivateFrameworks/CoreBluetoothUI.framework/Versions/Current/Resources/AssetPaths-B518.plist`
+- `/System/Library/PrivateFrameworks/CoreBluetoothUI.framework/Versions/Current/Resources/AssetPaths-Seed.plist`
+- `/System/Library/PrivateFrameworks/CoreBluetoothUI.framework/Versions/Current/Resources/B515r-23-SilverRED.icns`
+- `/System/Library/PrivateFrameworks/CoreBluetoothUI.framework/Versions/Current/Resources/B518-1-Black.icns`
+- `/System/Library/PrivateFrameworks/CoreBluetoothUI.framework/Versions/Current/Resources/B518-2-Cashmere.icns`
+- `/System/Library/PrivateFrameworks/CoreBluetoothUI.framework/Versions/Current/Resources/B518-3-Mint.icns`
+- `/System/Library/PrivateFrameworks/CoreBluetoothUI.framework/Versions/Current/Resources/B518-4-Pink.icns`
+- `/System/Library/PrivateFrameworks/HeadphoneManager.framework/Versions/A/Resources/8212.data`
+- `/System/Library/PrivateFrameworks/HeadphoneManager.framework/Versions/A/Resources/8214.data`
+- `/System/Library/PrivateFrameworks/HeadphoneManager.framework/Versions/A/Resources/8217.data`
+- `/System/Library/PrivateFrameworks/HeadphoneManager.framework/Versions/A/Resources/8231.data`
+- `/System/Library/PrivateFrameworks/HeadphoneManager.framework/Versions/A/Resources/8235.data`
+- `/System/Library/PrivateFrameworks/HeadphoneManager.framework/Versions/A/Resources/8237.data`
+- `/System/Library/PrivateFrameworks/HeadphoneManager.framework/Versions/A/Resources/8241.data`
+- `/System/Library/PrivateFrameworks/HeadphoneManager.framework/Versions/A/Resources/8246.data`
+- `/System/Library/PrivateFrameworks/HeadphoneManager.framework/Versions/A/Resources/8248.data`
+- `/System/Library/PrivateFrameworks/HeadphoneManager.framework/Versions/Current/Resources/8212.data`
+- `/System/Library/PrivateFrameworks/HeadphoneManager.framework/Versions/Current/Resources/8214.data`
+- `/System/Library/PrivateFrameworks/HeadphoneManager.framework/Versions/Current/Resources/8217.data`
+- `/System/Library/PrivateFrameworks/HeadphoneManager.framework/Versions/Current/Resources/8231.data`
+- `/System/Library/PrivateFrameworks/HeadphoneManager.framework/Versions/Current/Resources/8235.data`
+- `/System/Library/PrivateFrameworks/HeadphoneManager.framework/Versions/Current/Resources/8237.data`
+- `/System/Library/PrivateFrameworks/HeadphoneManager.framework/Versions/Current/Resources/8241.data`
+- `/System/Library/PrivateFrameworks/HeadphoneManager.framework/Versions/Current/Resources/8246.data`
+- `/System/Library/PrivateFrameworks/HeadphoneManager.framework/Versions/Current/Resources/8248.data`
+- `/System/Library/PrivateFrameworks/SPShared.framework/Versions/A/Resources/Localizable-HardwareFault.loctable`
+- `/System/Library/PrivateFrameworks/SPShared.framework/Versions/Current/Resources/Localizable-HardwareFault.loctable`
+- `/System/Library/PrivateFrameworks/SiriSharedUI.framework/Versions/A/Resources/replay.dat`
+- `/System/Library/PrivateFrameworks/SiriSharedUI.framework/Versions/A/Resources/replay_CampoDefaultRecording.dat`
+- `/System/Library/PrivateFrameworks/SiriSharedUI.framework/Versions/Current/Resources/replay.dat`
+- `/System/Library/PrivateFrameworks/SiriSharedUI.framework/Versions/Current/Resources/replay_CampoDefaultRecording.dat`
+- `/System/Library/Security/Certificates.bundle/Contents/Resources/Anchors/95829C3F0175BA8A25168A3C5206D5353245D9498F564137BF08B844A6C14310.cer`
+- `/System/Library/Templates/Data/Library/Documentation/License.lpdf/Contents/Resources/bg.lproj/License.html`
+- `/System/Library/Templates/Data/Library/Documentation/License.lpdf/Contents/Resources/bg.lproj/License.pdf`
+- `/System/Library/Templates/Data/Library/Documentation/License.lpdf/Contents/Resources/kk.lproj/License.html`
+- `/System/Library/Templates/Data/Library/Documentation/License.lpdf/Contents/Resources/kk.lproj/License.pdf`
+- `/System/Library/Templates/Data/Library/Documentation/License.lpdf/Contents/Resources/lt.lproj/License.html`
+- `/System/Library/Templates/Data/Library/Documentation/License.lpdf/Contents/Resources/lt.lproj/License.pdf`
+- `/System/Library/Templates/Data/Library/Documentation/License.lpdf/Contents/Resources/sl.lproj/License.html`
+- `/System/Library/Templates/Data/Library/Documentation/License.lpdf/Contents/Resources/sl.lproj/License.pdf`
+- `/System/iOSSupport/System/Library/PrivateFrameworks/Home.framework/Versions/A/Resources/HFSensitiveStrings-PebbleSoundscapes.loctable`
+- `/System/iOSSupport/System/Library/PrivateFrameworks/Home.framework/Versions/Current/Resources/HFSensitiveStrings-PebbleSoundscapes.loctable`

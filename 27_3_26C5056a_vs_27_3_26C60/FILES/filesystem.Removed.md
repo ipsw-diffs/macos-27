@@ -1,0 +1,32 @@
+## filesystem — Removed (30)
+
+- `/System/Library/FeatureFlags/Domain/MemoryTelemetry.plist`
+- `/System/Library/LaunchDaemons/com.apple.memoryanalyticsd.plist`
+- `/System/Library/Preferences/Logging/Subsystems/com.apple.FaceTime.plist`
+- `/System/Library/Preferences/Logging/Subsystems/com.apple.Home.framework.plist`
+- `/System/Library/Preferences/Logging/Subsystems/com.apple.IDS.plist`
+- `/System/Library/Preferences/Logging/Subsystems/com.apple.Messages.plist`
+- `/System/Library/Preferences/Logging/Subsystems/com.apple.MessagesEvents.plist`
+- `/System/Library/Preferences/Logging/Subsystems/com.apple.Registration.plist`
+- `/System/Library/Preferences/Logging/Subsystems/com.apple.StatusKit.plist`
+- `/System/Library/Preferences/Logging/Subsystems/com.apple.Transport.plist`
+- `/System/Library/Preferences/Logging/Subsystems/com.apple.apsd.plist`
+- `/System/Library/Preferences/Logging/Subsystems/com.apple.calls.calldirectory.plist`
+- `/System/Library/Preferences/Logging/Subsystems/com.apple.calls.callkit.plist`
+- `/System/Library/Preferences/Logging/Subsystems/com.apple.calls.callservicesd.plist`
+- `/System/Library/Preferences/Logging/Subsystems/com.apple.calls.conversationkit.plist`
+- `/System/Library/Preferences/Logging/Subsystems/com.apple.calls.facetime.plist`
+- `/System/Library/Preferences/Logging/Subsystems/com.apple.calls.incallservice.plist`
+- `/System/Library/Preferences/Logging/Subsystems/com.apple.calls.mobilephone.plist`
+- `/System/Library/Preferences/Logging/Subsystems/com.apple.calls.telephonyui.plist`
+- `/System/Library/Preferences/Logging/Subsystems/com.apple.calls.telephonyutilities.plist`
+- `/System/Library/Preferences/Logging/Subsystems/com.apple.memoryanalyticsd.plist`
+- `/System/Library/Preferences/Logging/Subsystems/com.apple.voicemail.plist`
+- `/System/Library/PrivateFrameworks/Ecosystem.framework/Support/GameTestIndicator`
+- `/System/Library/PrivateFrameworks/PowerlogLiteOperators.framework/Versions/A/Resources/ClientPermissions.plist`
+- `/System/Library/PrivateFrameworks/PowerlogLiteOperators.framework/Versions/Current/Resources/ClientPermissions.plist`
+- `/System/Library/Security/Certificates.bundle/Contents/Resources/Anchors/814406331B979FB14E87D1CB38ED0EF2BB5BEE0A1E728937D6BDD5D494FCD5E6.cer`
+- `/System/Library/Templates/Data/Library/Developer/CommandLineTools/.beta`
+- `/usr/bin/game-mode-detect`
+- `/usr/bin/game-test-tool`
+- `/usr/libexec/memoryanalyticsd`
