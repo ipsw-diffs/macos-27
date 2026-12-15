@@ -3,64 +3,28 @@ name: Discover macos-27 firmware
 on:
   schedule:
     - cron: "33 * * * *"
+  workflow_dispatch:
+    inputs:
+      poll:
+        description: Start the five-minute monitor instead of a single check
+        type: boolean
+        default: false
   pull_request:
     paths:
       - .github/workflows/discover.yml
       - diffs/**
       - manifests/**
       - track.json
-  workflow_dispatch:
 
 permissions: {}
 
-concurrency:
-  group: macos-27-discovery-${{ github.ref }}
-  cancel-in-progress: false
-
 jobs:
-  discover:
+  firmware:
     permissions:
-      contents: read
-    uses: ipsw-diffs/catalog/.github/workflows/discover.yml@eff1baf9d605b50b9135388f52448fb5d9feed19
-    with:
-      policy-path: track.json
-      manifests-dir: manifests
-
-  prepare:
-    needs: discover
-    if: >-
-      github.ref == 'refs/heads/main' &&
-      (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') &&
-      needs.discover.outputs.status == 'candidate'
-    runs-on: ubuntu-latest
-    permissions:
-      issues: read
-    outputs:
-      paused: ${{ steps.check.outputs.paused }}
-    steps:
-      - name: Check generation hold
-        id: check
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          count=$(gh issue list --repo "$GITHUB_REPOSITORY" --label generation-failed \
-            --state open --json number --jq length)
-          [[ "$count" =~ ^[0-9]+$ ]]
-          if ((count)); then
-            echo "::warning::Generation paused by $count open generation-failed issue(s)"
-          fi
-          echo "paused=$count" >> "$GITHUB_OUTPUT"
-
-  generate:
-    needs: [discover, prepare]
-    if: needs.prepare.outputs.paused == '0'
-    permissions:
+      actions: write
       contents: write
       issues: write
       pull-requests: write
-    uses: ipsw-diffs/catalog/.github/workflows/generate.yml@eff1baf9d605b50b9135388f52448fb5d9feed19
+    uses: ipsw-diffs/diff-action/.github/workflows/diff.yml@661d7ef1e0eecb9d4075f88a43501c27dbb00604
     with:
-      policy-path: track.json
-      manifests-dir: manifests
-      input-kind: ${{ needs.discover.outputs.edge-kind }}
+      poll: ${{ github.event_name == 'schedule' || inputs.poll == true }}
