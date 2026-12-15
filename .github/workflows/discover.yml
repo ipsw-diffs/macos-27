@@ -1,14 +1,11 @@
-name: Discover macOS 27 firmware
+name: Discover macos-27 firmware
 
 on:
   schedule:
-    # A backstop only: poll.yml dispatches this within minutes of a new build, while GitHub
-    # runs this schedule hours late.
     - cron: "33 * * * *"
   pull_request:
     paths:
       - .github/workflows/discover.yml
-      - docs/GENERATION-CLOSURE.md
       - diffs/**
       - manifests/**
       - track.json
@@ -24,12 +21,12 @@ jobs:
   discover:
     permissions:
       contents: read
-    uses: ipsw-diffs/catalog/.github/workflows/discover.yml@fc639bd5bdd044e644ec32d84e7bcf82380f4b91
+    uses: ipsw-diffs/catalog/.github/workflows/discover.yml@eff1baf9d605b50b9135388f52448fb5d9feed19
     with:
       policy-path: track.json
       manifests-dir: manifests
 
-  prepare-generation:
+  prepare:
     needs: discover
     if: >-
       github.ref == 'refs/heads/main' &&
@@ -37,66 +34,32 @@ jobs:
       needs.discover.outputs.status == 'candidate'
     runs-on: ubuntu-latest
     permissions:
-      contents: read
       issues: read
     outputs:
-      build: ${{ steps.state.outputs.build }}
-      branch: ${{ steps.state.outputs.branch }}
-      state: ${{ steps.state.outputs.state }}
+      paused: ${{ steps.check.outputs.paused }}
     steps:
-      - name: Resolve bounded generation state
-        id: state
+      - name: Check generation hold
+        id: check
         env:
-          DECISION: ${{ needs.discover.outputs.result }}
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          build="$(jq --exit-status --raw-output '.edges[0].to.build' <<< "$DECISION")"
-          [[ "$build" =~ ^[A-Za-z0-9]+$ ]]
-          branch="generated/macos-27-$build"
-          state=new
-          paused="$(gh issue list --repo "$GITHUB_REPOSITORY" --label generation-failed \
-            --state open --json number --jq length)"
-          if [ "$paused" != 0 ]; then
-            state=paused
-          elif git ls-remote --exit-code --heads \
-            "https://github.com/$GITHUB_REPOSITORY.git" \
-            "refs/heads/$branch" >/dev/null 2>&1; then
-            state=existing
+          count=$(gh issue list --repo "$GITHUB_REPOSITORY" --label generation-failed \
+            --state open --json number --jq length)
+          [[ "$count" =~ ^[0-9]+$ ]]
+          if ((count)); then
+            echo "::warning::Generation paused by $count open generation-failed issue(s)"
           fi
-          {
-            printf 'build=%s\n' "$build"
-            printf 'branch=%s\n' "$branch"
-            printf 'state=%s\n' "$state"
-          } >> "$GITHUB_OUTPUT"
-
-      - name: Summarize generation decision
-        env:
-          BRANCH: ${{ steps.state.outputs.branch }}
-          BUILD: ${{ steps.state.outputs.build }}
-          STATE: ${{ steps.state.outputs.state }}
-        run: |
-          {
-            echo '### macOS 27 generation decision'
-            echo
-            echo "- build: $BUILD"
-            echo "- branch: $BRANCH"
-            echo "- prior state: $STATE"
-            case "$STATE" in
-              new) echo '- result: start one reusable generation job' ;;
-              paused) echo '- result: no-op; close the open generation-failed issue to retry' ;;
-              *) echo '- result: no-op; this build already has a generated branch' ;;
-            esac
-          } >> "$GITHUB_STEP_SUMMARY"
+          echo "paused=$count" >> "$GITHUB_OUTPUT"
 
   generate:
-    needs: [discover, prepare-generation]
-    if: needs.prepare-generation.outputs.state == 'new'
+    needs: [discover, prepare]
+    if: needs.prepare.outputs.paused == '0'
     permissions:
       contents: write
       issues: write
       pull-requests: write
-    uses: ipsw-diffs/catalog/.github/workflows/generate.yml@fc639bd5bdd044e644ec32d84e7bcf82380f4b91
+    uses: ipsw-diffs/catalog/.github/workflows/generate.yml@eff1baf9d605b50b9135388f52448fb5d9feed19
     with:
       policy-path: track.json
       manifests-dir: manifests

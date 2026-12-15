@@ -13,6 +13,13 @@ release sequence is implied.
 | Device | Comparison | Manifest |
 | --- | --- | --- |
 | `Mac17,6` | [27.0 (26A428) → 27.2 (26B5086k)](diffs/27_0_26A428_vs_27_2_26B5086k/README.md) | [provenance](manifests/27_0_26A428_vs_27_2_26B5086k.json) |
+| `Mac17,6` | [27.0 (26A5353q) → 27.0 (26A5368g)](diffs/27_0_26A5353q_vs_27_0_26A5368g/README.md) | [provenance](manifests/27_0_26A5353q_vs_27_0_26A5368g.json) |
+| `Mac17,6` | [27.0 (26A5368g) → 27.0 (26A5378j)](diffs/27_0_26A5368g_vs_27_0_26A5378j/README.md) | [provenance](manifests/27_0_26A5368g_vs_27_0_26A5378j.json) |
+| `Mac17,6` | [27.0 (26A5378j) → 27.0 (26A5378n)](diffs/27_0_26A5378j_vs_27_0_26A5378n/README.md) | [provenance](manifests/27_0_26A5378j_vs_27_0_26A5378n.json) |
+| `Mac17,6` | [27.0 (26A5378n) → 27.0 (26A5388g)](diffs/27_0_26A5378n_vs_27_0_26A5388g/README.md) | [provenance](manifests/27_0_26A5378n_vs_27_0_26A5388g.json) |
+| `Mac17,6` | [27.0 (26A5388g) → 27.0 (26A5406e)](diffs/27_0_26A5388g_vs_27_0_26A5406e/README.md) | [provenance](manifests/27_0_26A5388g_vs_27_0_26A5406e.json) |
+| `Mac17,6` | [27.0 (26A5406e) → 27.0 (26A5416b)](diffs/27_0_26A5406e_vs_27_0_26A5416b/README.md) | [provenance](manifests/27_0_26A5406e_vs_27_0_26A5416b.json) |
+| `Mac17,6` | [27.0 (26A5416b) → 27.0 (26A5421a)](diffs/27_0_26A5416b_vs_27_0_26A5421a/README.md) | [provenance](manifests/27_0_26A5416b_vs_27_0_26A5421a.json) |
 | `Mac17,6` | [27.0 (26A5421a) → 27.0 (26A5425a)](diffs/27_0_26A5421a_vs_27_0_26A5425a/README.md) | [provenance](manifests/27_0_26A5421a_vs_27_0_26A5425a.json) |
 | `Mac17,6` | [27.0 (26A5425a) → 27.0 (26A428)](diffs/27_0_26A5425a_vs_27_0_26A428/README.md) | [provenance](manifests/27_0_26A5425a_vs_27_0_26A428.json) |
 | `Mac18,5` | [27.0 (26A428) → 27.0.1 (26A434)](diffs/27_0_26A428_vs_27_0_1_26A434/README.md) | [provenance](manifests/27_0_26A428_vs_27_0_1_26A434.json) |
@@ -25,6 +32,7 @@ release sequence is implied.
 | `Mac18,5` | [27.2 (26B5112a) → 27.2 (26B118)](diffs/27_2_26B5112a_vs_27_2_26B118/README.md) | [provenance](manifests/27_2_26B5112a_vs_27_2_26B118.json) |
 | `Mac18,5` | [27.3 (26C5035r) → 27.3 (26C5047e)](diffs/27_3_26C5035r_vs_27_3_26C5047e/README.md) | [provenance](manifests/27_3_26C5035r_vs_27_3_26C5047e.json) |
 | `Mac18,5` | [27.3 (26C5047e) → 27.3 (26C5056a)](diffs/27_3_26C5047e_vs_27_3_26C5056a/README.md) | [provenance](manifests/27_3_26C5047e_vs_27_3_26C5056a.json) |
+| `Mac18,5` | [27.3 (26C5056a) → 27.3 (26C60)](diffs/27_3_26C5056a_vs_27_3_26C60/README.md) | [provenance](manifests/27_3_26C5056a_vs_27_3_26C60.json) |
 | `Mac18,5` | [27.3 (26C60) → 27.3 (26C62)](diffs/27_3_26C60_vs_27_3_26C62/README.md) | [provenance](manifests/27_3_26C60_vs_27_3_26C62.json) |
 
 ## Layout and integrity
