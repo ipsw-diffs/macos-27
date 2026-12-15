@@ -1,0 +1,86 @@
+## com.apple.driver.AppleM2ScalerCSCDriver
+
+> `com.apple.driver.AppleM2ScalerCSCDriver`
+
+```diff
+
+-200.75.0.0.0
++200.80.0.0.0
+   __TEXT.__const: 0xc31f0
+-  __TEXT.__cstring: 0x26088
+-  __TEXT_EXEC.__text: 0x1413ac
++  __TEXT.__cstring: 0x26120
++  __TEXT_EXEC.__text: 0x1417ec
+   __TEXT_EXEC.__auth_stubs: 0xbc0
+   __DATA.__data: 0x22388
+   __DATA.__common: 0x2710
+   __DATA.__bss: 0x2134
+   __DATA_CONST.__mod_init_func: 0x698
+   __DATA_CONST.__mod_term_func: 0x668
+-  __DATA_CONST.__const: 0x3db38
++  __DATA_CONST.__const: 0x3dc08
+   __DATA_CONST.__kalloc_type: 0x4e40
+   __DATA_CONST.__kalloc_var: 0x13b0
+   __DATA_CONST.__auth_got: 0x5e0
+   __DATA_CONST.__got: 0xa8
+   __DATA_CONST.__auth_ptr: 0x88
+-  Functions: 10247
+-  Symbols:   9709
+-  CStrings:  3699
++  Functions: 10274
++  Symbols:   9711
++  CStrings:  3702
+ 
+Symbols:
++ __ZNK19AppleM2ScalerCSCHal22getMaxDmaStrideInBytesEv
++ __ZNK23AppleM2ScalerCSCHalMSR822getMaxDmaStrideInBytesEv
++ __ZZN19AppleM2ScalerCSCHal22clearShadowMapperCacheEjE22kalloc_type_view_11175
++ __ZZN19AppleM2ScalerCSCHal31mapShadowMapperCacheEntry_gatedE16ScalerMapperTypeP18IOMemoryDescriptorjE22kalloc_type_view_11105
++ __ZZN19AppleM2ScalerCSCHal31mapShadowMapperCacheEntry_gatedE16ScalerMapperTypeP18IOMemoryDescriptorjE22kalloc_type_view_11111
++ __ZZN19AppleM2ScalerCSCHal32updateShadowMapperCacheTTL_gatedEjyE22kalloc_type_view_11159
+- __ZZN19AppleM2ScalerCSCHal22clearShadowMapperCacheEjE22kalloc_type_view_11158
+- __ZZN19AppleM2ScalerCSCHal31mapShadowMapperCacheEntry_gatedE16ScalerMapperTypeP18IOMemoryDescriptorjE22kalloc_type_view_11088
+- __ZZN19AppleM2ScalerCSCHal31mapShadowMapperCacheEntry_gatedE16ScalerMapperTypeP18IOMemoryDescriptorjE22kalloc_type_view_11094
+- __ZZN19AppleM2ScalerCSCHal32updateShadowMapperCacheTTL_gatedEjyE22kalloc_type_view_11142
+Functions:
++ __ZNK19AppleM2ScalerCSCHal29tiledBufferAllocChunkValidityE19DestinationOrSourceP18M2ScalerCSCRequest
++ __ZNK19AppleM2ScalerCSCHal29tiledBufferAllocChunkValidityE19DestinationOrSourceP18M2ScalerCSCRequest
++ __ZNK19AppleM2ScalerCSCHal29tiledBufferAllocChunkValidityE19DestinationOrSourceP18M2ScalerCSCRequest
++ __ZNK19AppleM2ScalerCSCHal29tiledBufferAllocChunkValidityE19DestinationOrSourceP18M2ScalerCSCRequest
++ __ZNK19AppleM2ScalerCSCHal29tiledBufferAllocChunkValidityE19DestinationOrSourceP18M2ScalerCSCRequest
+~ __ZN23AppleM2ScalerCSCHalMSR824validateAddressingFormatEP18M2ScalerCSCRequest : 2124 -> 2648
++ __ZNK19AppleM2ScalerCSCHal29tiledBufferAllocChunkValidityE19DestinationOrSourceP18M2ScalerCSCRequest
++ __ZNK19AppleM2ScalerCSCHal29tiledBufferAllocChunkValidityE19DestinationOrSourceP18M2ScalerCSCRequest
++ __ZNK19AppleM2ScalerCSCHal18validateXAlignmentE19DestinationOrSourceP18M2ScalerCSCRequest
++ __ZNK19AppleM2ScalerCSCHal29tiledBufferAllocChunkValidityE19DestinationOrSourceP18M2ScalerCSCRequest
++ __ZNK19AppleM2ScalerCSCHal29tiledBufferAllocChunkValidityE19DestinationOrSourceP18M2ScalerCSCRequest
++ __ZNK19AppleM2ScalerCSCHal29tiledBufferAllocChunkValidityE19DestinationOrSourceP18M2ScalerCSCRequest
++ __ZNK19AppleM2ScalerCSCHal29tiledBufferAllocChunkValidityE19DestinationOrSourceP18M2ScalerCSCRequest
++ __ZNK19AppleM2ScalerCSCHal29tiledBufferAllocChunkValidityE19DestinationOrSourceP18M2ScalerCSCRequest
++ __ZNK19AppleM2ScalerCSCHal29tiledBufferAllocChunkValidityE19DestinationOrSourceP18M2ScalerCSCRequest
+~ __ZNK19AppleM2ScalerCSCHal18validateDimensionsE19DestinationOrSourceP18M2ScalerCSCRequest : 912 -> 1096
++ __ZN19AppleM2ScalerCSCHal32validateAndAdjustTransformFormatE19DestinationOrSourceP18M2ScalerCSCRequest
++ __ZNK19AppleM2ScalerCSCHal29tiledBufferAllocChunkValidityE19DestinationOrSourceP18M2ScalerCSCRequest
++ __ZNK19AppleM2ScalerCSCHal29tiledBufferAllocChunkValidityE19DestinationOrSourceP18M2ScalerCSCRequest
++ __ZNK19AppleM2ScalerCSCHal18validateXAlignmentE19DestinationOrSourceP18M2ScalerCSCRequest
++ __ZNK19AppleM2ScalerCSCHal29tiledBufferAllocChunkValidityE19DestinationOrSourceP18M2ScalerCSCRequest
++ __ZNK19AppleM2ScalerCSCHal29tiledBufferAllocChunkValidityE19DestinationOrSourceP18M2ScalerCSCRequest
++ __ZNK19AppleM2ScalerCSCHal29tiledBufferAllocChunkValidityE19DestinationOrSourceP18M2ScalerCSCRequest
++ __ZNK19AppleM2ScalerCSCHal29tiledBufferAllocChunkValidityE19DestinationOrSourceP18M2ScalerCSCRequest
++ __ZNK19AppleM2ScalerCSCHal29tiledBufferAllocChunkValidityE19DestinationOrSourceP18M2ScalerCSCRequest
++ __ZNK19AppleM2ScalerCSCHal29tiledBufferAllocChunkValidityE19DestinationOrSourceP18M2ScalerCSCRequest
++ __ZNK19AppleM2ScalerCSCHal29tiledBufferAllocChunkValidityE19DestinationOrSourceP18M2ScalerCSCRequest
++ __ZNK19AppleM2ScalerCSCHal29tiledBufferAllocChunkValidityE19DestinationOrSourceP18M2ScalerCSCRequest
+~ __ZN23AppleM2ScalerCSCHalMSR824validateAddressingFormatEP18M2ScalerCSCRequest.cold.2 : 48 -> 68
+~ __ZN23AppleM2ScalerCSCHalMSR824validateAddressingFormatEP18M2ScalerCSCRequest.cold.3 : 68 -> 48
+~ __ZN23AppleM2ScalerCSCHalMSR824validateAddressingFormatEP18M2ScalerCSCRequest.cold.6 : 48 -> 68
+~ __ZN23AppleM2ScalerCSCHalMSR824validateAddressingFormatEP18M2ScalerCSCRequest.cold.9 : 68 -> 48
+~ __ZN23AppleM2ScalerCSCHalMSR824validateAddressingFormatEP18M2ScalerCSCRequest.cold.11 : 48 -> 68
+~ __ZN23AppleM2ScalerCSCHalMSR824validateAddressingFormatEP18M2ScalerCSCRequest.cold.15 : 120 -> 48
+~ __ZN23AppleM2ScalerCSCHalMSR824validateAddressingFormatEP18M2ScalerCSCRequest.cold.16 : 48 -> 120
++ __ZN23AppleM2ScalerCSCHalMSR824validateAddressingFormatEP18M2ScalerCSCRequest.cold.20
+CStrings:
++ "%s %s DMA stride %llu exceeds %u\n"
++ "%s pitch exceeds the %u byte DMA stride register: luma=%u chroma=%u alpha=%u\n"
++ "Pix Format %s not supported for tiling\n"
+```

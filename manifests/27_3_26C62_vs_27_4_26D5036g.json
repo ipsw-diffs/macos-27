@@ -1,0 +1,29 @@
+{
+  "device": "Mac18,5",
+  "from": {
+    "build": "26C62",
+    "input": "UniversalMac_27.3_26C62_Restore.ipsw",
+    "version": "27.3"
+  },
+  "id": "macos-27.4-26C62-26D5036g",
+  "major_version": 27,
+  "payload": {
+    "entrypoint": "diffs/27_3_26C62_vs_27_4_26D5036g/README.md",
+    "git_tree": "1363f0d3c133968d308f13f74cc6ae122a5d9f9f",
+    "logical_bytes": 27853052,
+    "path": "diffs/27_3_26C62_vs_27_4_26D5036g",
+    "tracked_file_count": 2306
+  },
+  "platform": "macOS",
+  "schema_version": 1,
+  "source": {
+    "commit": "ec5423e2bfe8271519d67c98560a20101636c1dc",
+    "path": "27_3_26C62_vs_27_4_26D5036g",
+    "repository": "https://github.com/ipsw-diffs/macos-27"
+  },
+  "to": {
+    "build": "26D5036g",
+    "input": "UniversalMac_27.4_26D5036g_Restore.ipsw",
+    "version": "27.4"
+  }
+}

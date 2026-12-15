@@ -1,0 +1,995 @@
+## ImageIO
+
+> `/System/Library/Frameworks/ImageIO.framework/Versions/A/ImageIO`
+
+```diff
+
+-2851.2.5.0.0
+-  __TEXT.__text: 0x3cecec
+-  __TEXT.__objc_methlist: 0xd68
+-  __TEXT.__const: 0x2b620
+-  __TEXT.__gcc_except_tab: 0x1d91c
+-  __TEXT.__cstring: 0x78785
+-  __TEXT.__oslogstring: 0x17
+-  __TEXT.__constg_swiftt: 0x26a4
+-  __TEXT.__swift5_typeref: 0x3d88
+-  __TEXT.__swift5_builtin: 0x154
+-  __TEXT.__swift5_fieldmd: 0x7a54
+-  __TEXT.__swift5_reflstr: 0x50cf
+-  __TEXT.__swift5_assocty: 0x1cd8
+-  __TEXT.__swift5_proto: 0x1694
+-  __TEXT.__swift5_types: 0x490
+-  __TEXT.__swift5_capture: 0x210
+-  __TEXT.__swift5_protos: 0x3c
++2851.3.2.0.0
++  __TEXT.__text: 0x42cfc0
++  __TEXT.__objc_methlist: 0xd80
++  __TEXT.__const: 0x2f390
++  __TEXT.__gcc_except_tab: 0x211b8
++  __TEXT.__cstring: 0x7939e
++  __TEXT.__oslogstring: 0x4d3
++  __TEXT.__constg_swiftt: 0x3890
++  __TEXT.__swift5_typeref: 0x4aa4
++  __TEXT.__swift5_builtin: 0x1b8
++  __TEXT.__swift5_fieldmd: 0x9684
++  __TEXT.__swift5_reflstr: 0x6411
++  __TEXT.__swift5_assocty: 0x1ec0
++  __TEXT.__swift5_proto: 0x19a8
++  __TEXT.__swift5_types: 0x610
++  __TEXT.__swift5_protos: 0x64
++  __TEXT.__swift5_types2: 0x8
++  __TEXT.__swift5_mpenum: 0x20
++  __TEXT.__swift5_capture: 0x2c0
+   __TEXT.__swift_as_entry: 0x10
+   __TEXT.__swift_as_cont: 0x10
+-  __TEXT.__swift5_mpenum: 0x8
+   __TEXT.__ustring: 0x30
+-  __TEXT.__unwind_info: 0x148c8
+-  __TEXT.__eh_frame: 0x90dc
++  __TEXT.__unwind_info: 0x16708
++  __TEXT.__eh_frame: 0xeb9c
+   __TEXT.__objc_stubs: 0x0
+   __TEXT.__auth_stubs: 0x0
+   __TEXT.__objc_classname: 0x0
+   __TEXT.__objc_methname: 0x0
+   __TEXT.__objc_methtype: 0x0
+-  __DATA_CONST.__const: 0x47888
+-  __DATA_CONST.__objc_classlist: 0x60
++  __DATA_CONST.__const: 0x478d8
++  __DATA_CONST.__objc_classlist: 0xb0
+   __DATA_CONST.__objc_protolist: 0x18
+   __DATA_CONST.__objc_imageinfo: 0x8
+   __DATA_CONST.__weak_got: 0x10
+-  __DATA_CONST.__objc_selrefs: 0xb08
++  __DATA_CONST.__objc_selrefs: 0xb48
+   __DATA_CONST.__objc_superrefs: 0x40
+   __DATA_CONST.__objc_arraydata: 0x470
+-  __DATA_CONST.__got: 0xaf8
+-  __AUTH_CONST.__const: 0x4efc0
+-  __AUTH_CONST.__cfstring: 0x36080
+-  __AUTH_CONST.__objc_const: 0x11d0
++  __DATA_CONST.__got: 0xb98
++  __AUTH_CONST.__const: 0x52498
++  __AUTH_CONST.__cfstring: 0x360e0
++  __AUTH_CONST.__objc_const: 0x1b40
+   __AUTH_CONST.__weak_auth_got: 0x30
+   __AUTH_CONST.__objc_doubleobj: 0x20
+   __AUTH_CONST.__objc_intobj: 0x6d8
+   __AUTH_CONST.__objc_floatobj: 0x10
+   __AUTH_CONST.__objc_dictobj: 0x78
+-  __AUTH_CONST.__auth_got: 0x32d8
+-  __AUTH.__objc_data: 0x370
+-  __AUTH.__data: 0x15c8
+-  __AUTH.__thread_vars: 0x18
+-  __AUTH.__thread_bss: 0x1
++  __AUTH_CONST.__auth_got: 0x35e0
++  __AUTH.__objc_data: 0x420
++  __AUTH.__data: 0x1e18
++  __AUTH.__thread_vars: 0x30
++  __AUTH.__thread_bss: 0x2
+   __DATA.__objc_ivar: 0xa4
+-  __DATA.__data: 0x6440
+-  __DATA.__bss: 0x308a8
+-  __DATA.__common: 0xaf0
+-  __DATA_DIRTY.__data: 0x38c
++  __DATA.__data: 0x7290
++  __DATA.__bss: 0x35b58
++  __DATA.__common: 0xb38
++  __DATA_DIRTY.__data: 0x37c
+   __DATA_DIRTY.__crash_info: 0x148
+   __DATA_DIRTY.__bss: 0x1050
+   __DATA_DIRTY.__common: 0xfe0
+
+   - /System/Library/PrivateFrameworks/AppleJPEG.framework/Versions/A/AppleJPEG
+   - /System/Library/PrivateFrameworks/CollectionsInternal.framework/Versions/A/CollectionsInternal
+   - /System/Library/PrivateFrameworks/CoreAnalytics.framework/Versions/A/CoreAnalytics
++  - /System/Library/PrivateFrameworks/FeatureFlags.framework/Versions/A/FeatureFlags
+   - /System/Library/PrivateFrameworks/IOSurfaceAccelerator.framework/Versions/A/IOSurfaceAccelerator
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libate.dylib
+
+   - /usr/lib/libexpat.1.dylib
+   - /usr/lib/libobjc.A.dylib
+   - /usr/lib/libz.1.dylib
++  - /usr/lib/swift/libswiftAccelerate.dylib
++  - /usr/lib/swift/libswiftCompression.dylib
+   - /usr/lib/swift/libswiftCore.dylib
+   - /usr/lib/swift/libswiftCoreFoundation.dylib
+   - /usr/lib/swift/libswiftDispatch.dylib
+
+   - /usr/lib/swift/libswiftMetal.dylib
+   - /usr/lib/swift/libswiftObjectiveC.dylib
+   - /usr/lib/swift/libswiftRegexBuilder.dylib
++  - /usr/lib/swift/libswiftSynchronization.dylib
+   - /usr/lib/swift/libswiftUniformTypeIdentifiers.dylib
+   - /usr/lib/swift/libswiftXPC.dylib
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+-  Functions: 19885
+-  Symbols:   22191
+-  CStrings:  15291
++  - /usr/lib/swift/libswiftsimd.dylib
++  Functions: 21390
++  Symbols:   22794
++  CStrings:  15391
+ 
+Symbols:
++ GCC_except_table127
++ GCC_except_table138
++ GCC_except_table145
++ GCC_except_table153
++ GCC_except_table158
++ GCC_except_table160
++ GCC_except_table162
++ GCC_except_table165
++ GCC_except_table170
++ GCC_except_table172
++ GCC_except_table189
++ GCC_except_table201
++ GCC_except_table212
++ GCC_except_table214
++ GCC_except_table219
++ GCC_except_table224
++ GCC_except_table231
++ GCC_except_table232
++ GCC_except_table237
++ GCC_except_table238
++ GCC_except_table246
++ GCC_except_table247
++ GCC_except_table256
++ GCC_except_table257
++ GCC_except_table260
++ GCC_except_table261
++ GCC_except_table277
++ GCC_except_table278
++ GCC_except_table297
++ _CGImageSourceCopyInputData
++ _CGImageSourceSetCodecComparisonTelemetryHandler
++ _CGRectIsNull
++ _CreateReader_SwiftGIF
++ _CreateReader_SwiftPNG
++ _CreateReader_SwiftPSD
++ _IIODecoderComparison_GetClientProcess
++ _IIODecoderComparison_GetImageIOVersion
++ _IIODecoderComparison_alternateDecoder
++ _IIODecoderComparison_animatedFramesEndIndex
++ _IIODecoderComparison_faultInjectionEnvSet
++ _IIODecoderComparison_imageHasPixelData
++ _IIODecoderComparison_imageIORooted
++ _IIODecoderComparison_processUsesOOP
++ _IIODecoderComparison_report
++ _IIODecoderComparison_shouldSample
++ _IIODecoderComparison_upload
++ _IIO_DecoderComparison
++ _IIO_ViaTelemetryHandler
++ _OBJC_CLASS_$_NSFileHandle
++ _OBJC_CLASS_$_NSProcessInfo
++ _OBJC_CLASS_$_NSUserDefaults
++ _OBJC_CLASS_$_OS_dispatch_queue
++ _OBJC_METACLASS_$_NSUserDefaults
++ _OBJC_METACLASS_$__TtC7ImageIOP33_31574E5E26720F30074079416C2BF41720SendableUserDefaults
++ _OUTLINED_FUNCTION_32
++ _SwiftGlobalInfo_release
++ _SwiftReadPluginBase_copiesBlocksIntoIOSurface
++ _SwiftReadPluginBase_decodeImage
++ _SwiftReadPluginBase_initialize
++ _SwiftReadPluginBase_loadDataFromXPCObject
++ _SwiftReadPluginBase_loadWithoutXPCPayload
++ _SwiftReadPluginBase_release
++ _SwiftReadPluginBase_saveDataToXPCObject
++ _SwiftReadPluginBase_shouldCacheImmediately
++ _SwiftReader_createGlobalInfoData
++ _SwiftReader_features
++ _SwiftReader_findJPEGThumbnail
++ _SwiftReader_getImageCount
++ _SwiftReader_optionsMatch
++ _SwiftReader_readPluginType
++ _SwiftReader_release
++ _SwiftReader_testHeader
++ _SwiftReader_updateGlobalInfo
++ _SwiftReader_updateSourceProperties
++ __DATA__TtC7ImageIO14SwiftGIFPlugin
++ __DATA__TtC7ImageIO14SwiftGIFReader
++ __DATA__TtC7ImageIO14SwiftPNGPlugin
++ __DATA__TtC7ImageIO14SwiftPNGReader
++ __DATA__TtC7ImageIO15SwiftGlobalInfo
++ __DATA__TtC7ImageIO15SwiftReaderBase
++ __DATA__TtC7ImageIO19SwiftReadPluginBase
++ __DATA__TtC7ImageIO8SwiftGIF
++ __DATA__TtC7ImageIO8SwiftPNG
++ __DATA__TtC7ImageIOP33_31574E5E26720F30074079416C2BF41720SendableUserDefaults
++ __INSTANCE_METHODS__TtC7ImageIOP33_31574E5E26720F30074079416C2BF41720SendableUserDefaults
++ __IVARS__TtC7ImageIO14SwiftGIFPlugin
++ __IVARS__TtC7ImageIO14SwiftPNGPlugin
++ __IVARS__TtC7ImageIO15SwiftGlobalInfo
++ __IVARS__TtC7ImageIO15SwiftReaderBase
++ __IVARS__TtC7ImageIO8SwiftGIF
++ __IVARS__TtC7ImageIO8SwiftPNG
++ __IVARS__TtC7ImageIOP33_B832F40690C695A129CB132D61A91DC214SharedValueBox
++ __METACLASS_DATA__TtC7ImageIO14SwiftGIFPlugin
++ __METACLASS_DATA__TtC7ImageIO14SwiftGIFReader
++ __METACLASS_DATA__TtC7ImageIO14SwiftPNGPlugin
++ __METACLASS_DATA__TtC7ImageIO14SwiftPNGReader
++ __METACLASS_DATA__TtC7ImageIO15SwiftGlobalInfo
++ __METACLASS_DATA__TtC7ImageIO15SwiftReaderBase
++ __METACLASS_DATA__TtC7ImageIO19SwiftReadPluginBase
++ __METACLASS_DATA__TtC7ImageIO8SwiftGIF
++ __METACLASS_DATA__TtC7ImageIO8SwiftPNG
++ __METACLASS_DATA__TtC7ImageIOP33_31574E5E26720F30074079416C2BF41720SendableUserDefaults
++ __Z15IIOSkipMetadataPK13IIODictionary
++ __Z19IIOSkipXMP_and_IPTCPK13IIODictionary
++ __Z22IIOLogBlockDecodeErrorij
++ __Z23IIODecoderComparisonRunP13CGImageSourceP14IIOImageSourcemPK14__CFDictionaryP7CGImagej
++ __Z29IIOProviderIsDrawingThumbnailP15CGImageProvider
++ __Z29IIOSetProviderIsPremultipliedP15CGImageProviderb
++ __Z31SwiftGlobalInfo_withReadSessionP19IIOImageReadSessionPFPvvEPFvS1_S1_ES1_
++ __Z32CreateMetadataFromXMPSidecarDataNSt3__14spanIKhLm18446744073709551615EEE
++ __Z38IIOMetadataFlagsFromImageSourceOptionsPK13IIODictionary
++ __Z6memchrB9fqe220106Ua9enable_ifIXLb1EEEPKvim
++ __ZL15IIOSkipMetadataRK13IIODictionary
++ __ZL17sTelemetryHandler
++ __ZL19IIOSkipXMP_and_IPTCRK13IIODictionary
++ __ZL20CGImageMetadataMergeP15CGImageMetadataPKS_RK13IIODictionary
++ __ZL21sTelemetryHandlerLock
++ __ZL24IIO_ExpandGray16ToRGBA16RK13vImage_BufferbS1_
++ __ZL27CreateMetadataFromXMPBufferNSt3__14spanIKhLm18446744073709551615EEE
++ __ZL28CreateMetadataFromDatabufferNSt3__14spanIKhLm18446744073709551615EEEj
++ __ZL28IIOComparisonHashMetadataXMPP13CGImageSourcePK14__CFDictionarymPy
++ __ZL28IIOGetOrientationFromXMPDataNSt3__14spanIKhLm18446744073709551615EEE
++ __ZL30IIOAddLegacyAndSwiftReaderPairRNSt3__16vectorINS_10unique_ptrI10IIO_ReaderNS_14default_deleteIS2_EEEENS_9allocatorIS5_EEEEPS2_PFSA_vEbb
++ __ZL32CGColorSpaceCreateWithCopyOfDataNSt3__14spanIKhLm18446744073709551615EEE
++ __ZL32IIOCopyPayloadWithDeliveryColumnPK14__CFDictionaryb
++ __ZL48$So14IIO_DEBUGFLAGSV$dDisableSubsamplePNG$getter14IIO_DEBUGFLAGS
++ __ZN10z_stream_sC1Ev
++ __ZN11IIOGeometry11setRowBytesEy
++ __ZN11IIOGeometry12setByteOrderEj
++ __ZN11IIOGeometry8setAlphaE16CGImageAlphaInfo
++ __ZN12IIOImageRead17withGlobalInfoPtrENSt3__110type_indexEU13block_pointerFvRNS0_10shared_ptrIvEEE
++ __ZN13IIODictionaryC2Ev
++ __ZN13IIOSubsampler13subsampleRowsEPhjS0_Pj
++ __ZN13IIOSubsampler9subsampleENSt3__14spanIKhLm18446744073709551615EEEjNS1_IhLm18446744073709551615EEEj
++ __ZN14IIOImageSource16getStatusAtIndexEm
++ __ZN14IIOImageSource18extractHintOptionsEP13IIODictionary
++ __ZN15SwiftReadPlugin10initializeEP13IIODictionary
++ __ZN15SwiftReadPlugin11setMetadataEP15CGImageMetadata
++ __ZN15SwiftReadPlugin13releaseBlocksEv
++ __ZN15SwiftReadPlugin13setColorSpaceEP12CGColorSpace
++ __ZN15SwiftReadPlugin14decodeImageImpEP18IIODecodeParameter12IIOImageTypePP11__IOSurfacePP10__CVBufferPP15CGImageBlockSet
++ __ZN15SwiftReadPlugin14openBlockArrayEv
++ __ZN15SwiftReadPlugin14setImageStatusE19CGImageSourceStatus
++ __ZN15SwiftReadPlugin15adoptImageBlockEjPvm6CGRectmb
++ __ZN15SwiftReadPlugin15emptyBlockArrayEb
++ __ZN15SwiftReadPlugin15setUsedRowBytesEy
++ __ZN15SwiftReadPlugin16cacheImmediatelyEPK14__CFDictionaryP7CGImage
++ __ZN15SwiftReadPlugin17getReadPluginDataEv
++ __ZN15SwiftReadPlugin17releaseBlockArrayEv
++ __ZN15SwiftReadPlugin19addBlockCoveredRectE6CGRect
++ __ZN15SwiftReadPlugin19saveDataToXPCObjectEPv
++ __ZN15SwiftReadPlugin20copyBlockToIOSurfaceEP12CGImageBlockP11__IOSurface
++ __ZN15SwiftReadPlugin21loadDataFromXPCObjectEPv
++ __ZN15SwiftReadPlugin23fillBlockArrayFromCacheEv
++ __ZN15SwiftReadPlugin25copyBlockArrayToIOSurfaceEP11__IOSurface
++ __ZN15SwiftReadPluginC1EP11CGImagePlusjxjPKcPv
++ __ZN15SwiftReadPluginC1EP18ReadPluginInitDatajPKcPv
++ __ZN15SwiftReadPluginD0Ev
++ __ZN15SwiftReadPluginD1Ev
++ __ZN15SwiftReadPluginD2Ev
++ __ZN16IIO_Reader_Swift10testHeaderEPKhmPK10__CFString16IIOHeaderOptions
++ __ZN16IIO_Reader_Swift13getImageCountEP19IIOImageReadSessionP13IIODictionaryP19CGImageSourceStatusPj
++ __ZN16IIO_Reader_Swift13initThumbnailEP13CGImagePluginmm
++ __ZN16IIO_Reader_Swift14compareOptionsEPK14__CFDictionaryS2_
++ __ZN16IIO_Reader_Swift16createReadPluginEP11CGImagePlusjx
++ __ZN16IIO_Reader_Swift16createReadPluginEP18ReadPluginInitData
++ __ZN16IIO_Reader_Swift16updateGlobalInfoEP19IIOImageReadSessionPhm
++ __ZN16IIO_Reader_Swift20createGlobalInfoDataEP19IIOImageReadSession
++ __ZN16IIO_Reader_Swift21deserializeGlobalInfoEPhm
++ __ZN16IIO_Reader_Swift22hasCustomThumbnailProcEv
++ __ZN16IIO_Reader_Swift22updateSourcePropertiesEP19IIOImageReadSessionP13IIODictionaryS3_S3_P19CGImageSourceStatus
++ __ZN16IIO_Reader_Swift23hasCustomImageCountProcEv
++ __ZN16IIO_Reader_Swift27hasCustomCompareOptionsProcEv
++ __ZN16IIO_Reader_Swift29hasCustomSourcePropertiesProcEv
++ __ZN16IIO_Reader_Swift6createEPK10__CFStringPKcjS4_mmPv
++ __ZN16IIO_Reader_SwiftC2EPK10__CFStringPKcjS4_mmPv
++ __ZN16IIO_Reader_SwiftD0Ev
++ __ZN16IIO_Reader_SwiftD1Ev
++ __ZN16IIO_Reader_SwiftD2Ev
++ __ZN16os_unfair_lock_sC1Ev
++ __ZN18IIODecodeParameter5indexEv
++ __ZN18IIODecodeParameter8providerEv
++ __ZN28IIOComparisonReentrancyGuard7sActiveE
++ __ZN28IIOComparisonReentrancyGuard7sActiveE$tlv$init
++ __ZNK11IIOGeometry5alphaEv
++ __ZNK11IIOGeometry8rowBytesEv
++ __ZNK13IIODictionary11containsKeyEPK10__CFString
++ __ZNK13IIODictionary11containsKeyEPKc
++ __ZNK13IIODictionary13getBoolForKeyEPK10__CFString
++ __ZNK13IIODictionary13getBoolForKeyEPKc
++ __ZNK13IIODictionary14getFloatForKeyEPK10__CFString
++ __ZNK13IIODictionary14getGroupForKeyEPK10__CFStringb
++ __ZNK13IIODictionary15getDoubleForKeyEPK10__CFString
++ __ZNK13IIODictionary15getObjectForKeyEPK10__CFString
++ __ZNK13IIODictionary15getObjectForKeyEPKc
++ __ZNK13IIODictionary15getUint32ForKeyEPK10__CFString
++ __ZNK13IIODictionary15getUint32ForKeyEPKc
++ __ZNK13IIODictionary15getUint64ForKeyEPK10__CFString
++ __ZNK13IIODictionary15getUint64ForKeyEPKc
++ __ZNK13IIODictionary16containsKeyGroupEPK10__CFStringS2_
++ __ZNK13IIODictionary16getBoolFromValueEPKv
++ __ZNK13IIODictionary18getBoolForKeyGroupEPK10__CFStringS2_
++ __ZNK13IIODictionary19getFloatForKeyGroupEPK10__CFStringS2_
++ __ZNK13IIODictionary20getDoubleForKeyGroupEPK10__CFStringS2_
++ __ZNK13IIODictionary20getObjectForKeyGroupEPK10__CFStringS2_
++ __ZNK13IIODictionary20getObjectForKeyGroupEPKcS1_
++ __ZNK13IIODictionary20getUint32ForKeyGroupEPK10__CFStringS2_
++ __ZNK13IIODictionary21getArrayObjectForPathEPK10__CFString
++ __ZNK13IIODictionary21getArrayObjectForPathEPKc
++ __ZNK13IIODictionary26getFloatFromRationalForKeyEPK10__CFString
++ __ZNK13IIODictionary27getDoubleFromRationalForKeyEPK10__CFString
++ __ZNK13IIODictionary33getArrayObjectForPathWithIndexingEPK10__CFString
++ __ZNK13IIODictionary8getCountEv
++ __ZNK15SwiftReadPlugin10getOptionsEv
++ __ZNK15SwiftReadPlugin11getBlockEndEv
++ __ZNK15SwiftReadPlugin11getMetadataEv
++ __ZNK15SwiftReadPlugin12getSwiftTypeEv
++ __ZNK15SwiftReadPlugin13getBlockStartEv
++ __ZNK15SwiftReadPlugin13getColorSpaceEv
++ __ZNK15SwiftReadPlugin13getPropertiesEv
++ __ZNK15SwiftReadPlugin14getReadSessionEv
++ __ZNK15SwiftReadPlugin15getUsedRowBytesEv
++ __ZNK15SwiftReadPlugin9getHeaderEv
++ __ZNKSt3__120__shared_ptr_pointerIPvPFvS1_ENS_9allocatorIvEEE13__get_deleterERKSt9type_info
++ __ZNSt3__110shared_ptrIvEC2B9fqe220106IvPFvPvELi0EEEPT_T0_
++ __ZNSt3__110unique_ptrI14__CFDictionary14CFTypeReleaserE5resetB9fqe220106EPS1_
++ __ZNSt3__120__shared_ptr_pointerIPvPFvS1_ENS_9allocatorIvEEE16__on_zero_sharedEv
++ __ZNSt3__120__shared_ptr_pointerIPvPFvS1_ENS_9allocatorIvEEE21__on_zero_shared_weakEv
++ __ZNSt3__120__shared_ptr_pointerIPvPFvS1_ENS_9allocatorIvEEED0Ev
++ __ZNSt3__120__shared_ptr_pointerIPvPFvS1_ENS_9allocatorIvEEED1Ev
++ __ZNSt3__14spanIKhLm18446744073709551615EEC1B9fqe220106IPS1_EET_m
++ __ZTI15SwiftReadPlugin
++ __ZTI16IIO_Reader_Swift
++ __ZTI18SwiftGlobalInfoKey
++ __ZTIFvPvE
++ __ZTINSt3__120__shared_ptr_pointerIPvPFvS1_ENS_9allocatorIvEEEE
++ __ZTIPFvPvE
++ __ZTS15SwiftReadPlugin
++ __ZTS16IIO_Reader_Swift
++ __ZTS18SwiftGlobalInfoKey
++ __ZTSFvPvE
++ __ZTSNSt3__120__shared_ptr_pointerIPvPFvS1_ENS_9allocatorIvEEEE
++ __ZTSPFvPvE
++ __ZTV15SwiftReadPlugin
++ __ZTV16IIO_Reader_Swift
++ __ZTVN10__cxxabiv119__pointer_type_infoE
++ __ZTVN10__cxxabiv120__function_type_infoE
++ __ZTVNSt3__120__shared_ptr_pointerIPvPFvS1_ENS_9allocatorIvEEEE
++ __ZZ23IIODecoderComparisonLogvE4sLog
++ __ZZ23IIODecoderComparisonLogvE5sOnce
++ __ZZ38IIODecoderComparison_GetImageIOVersionE8sVersion
++ __ZZ38IIODecoderComparison_GetImageIOVersionE9onceToken
++ __ZZNSt3__112__hash_tableINS_17__hash_value_typeINS_10type_indexENS_10shared_ptrIvEEEENS_22__unordered_map_hasherIS2_NS_4pairIKS2_S4_EENS_4hashIS2_EENS_8equal_toIS2_EEEENS_21__unordered_map_equalIS2_S9_SD_SB_EENS_9allocatorIS9_EEE16__emplace_uniqueB9fqe220106IJRKNS_21piecewise_construct_tENS_5tupleIJRS8_EEENSO_IJEEEEEENS7_INS_15__hash_iteratorIPNS_11__hash_nodeIS5_PvEEEEbEEDpOT_ENKUlSP_SN_OSQ_OSR_E_clESP_SN_S12_S13_
++ ___IIODecoderComparison_GetImageIOVersion_block_invoke
++ ___IIODecoderComparison_upload_block_invoke
++ ____Z23IIODecoderComparisonLogv_block_invoke
++ ____Z31SwiftGlobalInfo_withReadSessionP19IIOImageReadSessionPFPvvEPFvS1_S1_ES1__block_invoke
++ ___block_descriptor_40_e8_32o_e19_"NSDictionary"8?0l
++ ___copy_helper_block_e8_32o
++ ___destroy_helper_block_e8_32o
++ ___swift_cannot_copy_noncopyable_type
++ ___swift_destroy_boxed_opaque_existential_0Tm
++ ___swift_memcpy100_8
++ ___swift_memcpy11_4
++ ___swift_memcpy122_8
++ ___swift_memcpy12_4
++ ___swift_memcpy12_8
++ ___swift_memcpy146_8
++ ___swift_memcpy179_8
++ ___swift_memcpy20_8
++ ___swift_memcpy21_8
++ ___swift_memcpy27_8
++ ___swift_memcpy32_16
++ ___swift_memcpy32_4
++ ___swift_memcpy34_8
++ ___swift_memcpy42_4
++ ___swift_memcpy48_16
++ ___swift_memcpy4_1
++ ___swift_memcpy55_8
++ ___swift_memcpy5_4
++ ___swift_memcpy64_16
++ ___swift_memcpy68_8
++ ___swift_memcpy84_8
++ ___swift_memcpy8_4
++ ___swift_memcpy97_8
++ __swiftEmptySetSingleton
++ __swift_FORCE_LOAD_$_swiftAccelerate
++ __swift_FORCE_LOAD_$_swiftAccelerate_$_ImageIO
++ __swift_FORCE_LOAD_$_swiftCompression
++ __swift_FORCE_LOAD_$_swiftCompression_$_ImageIO
++ __swift_FORCE_LOAD_$_swiftsimd
++ __swift_FORCE_LOAD_$_swiftsimd_$_ImageIO
++ _adler32_z
++ _arc4random
++ _associated conformance 7ImageIO0A13IOFeatureFlagOSHAASQ
++ _associated conformance 7ImageIO10PNGBlendOpVSHAASQ
++ _associated conformance 7ImageIO12PNGColorTypeOSHAASQ
++ _associated conformance 7ImageIO12PNGDisposeOpVSHAASQ
++ _associated conformance 7ImageIO13PNGColorStateV10CodingKeys33_C02DB53E80DA3232BEA157BE4484C2A5LLOSHAASQ
++ _associated conformance 7ImageIO13PNGColorStateV10CodingKeys33_C02DB53E80DA3232BEA157BE4484C2A5LLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 7ImageIO13PNGColorStateV10CodingKeys33_C02DB53E80DA3232BEA157BE4484C2A5LLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 7ImageIO13PNGColorspaceV5FlagsVs10SetAlgebraAASQ
++ _associated conformance 7ImageIO13PNGColorspaceV5FlagsVs10SetAlgebraAAs25ExpressibleByArrayLiteral
++ _associated conformance 7ImageIO13PNGColorspaceV5FlagsVs9OptionSetAASY
++ _associated conformance 7ImageIO13PNGColorspaceV5FlagsVs9OptionSetAAs0F7Algebra
++ _associated conformance 7ImageIO14GIFPluginStateV10CodingKeys33_654CA446DF7FA809675115B9F9571925LLOSHAASQ
++ _associated conformance 7ImageIO14GIFPluginStateV10CodingKeys33_654CA446DF7FA809675115B9F9571925LLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 7ImageIO14GIFPluginStateV10CodingKeys33_654CA446DF7FA809675115B9F9571925LLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 7ImageIO14PNGDecoderModeOSHAASQ
++ _associated conformance 7ImageIO14PNGIDOTSegmentV10CodingKeys33_A5647FF2CB4EF74DC67E3D764E85AB67LLOSHAASQ
++ _associated conformance 7ImageIO14PNGIDOTSegmentV10CodingKeys33_A5647FF2CB4EF74DC67E3D764E85AB67LLOs0D3KeyAAs23CustomStringConvertible
++ _associated conformance 7ImageIO14PNGIDOTSegmentV10CodingKeys33_A5647FF2CB4EF74DC67E3D764E85AB67LLOs0D3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 7ImageIO15PNGParseOptionsV10CodingKeys33_F5722E6F542F8DFD3A9068805FCCA25FLLOSHAASQ
++ _associated conformance 7ImageIO15PNGParseOptionsV10CodingKeys33_F5722E6F542F8DFD3A9068805FCCA25FLLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 7ImageIO15PNGParseOptionsV10CodingKeys33_F5722E6F542F8DFD3A9068805FCCA25FLLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 7ImageIO15PNGStreamLayoutV10CodingKeys33_F5722E6F542F8DFD3A9068805FCCA25FLLOSHAASQ
++ _associated conformance 7ImageIO15PNGStreamLayoutV10CodingKeys33_F5722E6F542F8DFD3A9068805FCCA25FLLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 7ImageIO15PNGStreamLayoutV10CodingKeys33_F5722E6F542F8DFD3A9068805FCCA25FLLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 7ImageIO15PNGTransparencyO10CodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLOSHAASQ
++ _associated conformance 7ImageIO15PNGTransparencyO10CodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLOs0D3KeyAAs23CustomStringConvertible
++ _associated conformance 7ImageIO15PNGTransparencyO10CodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLOs0D3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 7ImageIO15PNGTransparencyO13RgbCodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLOSHAASQ
++ _associated conformance 7ImageIO15PNGTransparencyO13RgbCodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 7ImageIO15PNGTransparencyO13RgbCodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 7ImageIO15PNGTransparencyO14GrayCodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLOSHAASQ
++ _associated conformance 7ImageIO15PNGTransparencyO14GrayCodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 7ImageIO15PNGTransparencyO14GrayCodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 7ImageIO15PNGTransparencyO17PaletteCodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLOSHAASQ
++ _associated conformance 7ImageIO15PNGTransparencyO17PaletteCodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 7ImageIO15PNGTransparencyO17PaletteCodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 7ImageIO16PNGPropertyTableVSTAA8IteratorST_St
++ _associated conformance 7ImageIO18PNGMetadataPayloadV4KindOSHAASQ
++ _associated conformance 7ImageIO18PNGNamedColorSpaceOSHAASQ
++ _associated conformance 7ImageIO19SwiftReadPluginBaseC10CodingKeysVs0G3KeyAAs23CustomStringConvertible
++ _associated conformance 7ImageIO19SwiftReadPluginBaseC10CodingKeysVs0G3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 7ImageIO7PNGCgBIV10CodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLOSHAASQ
++ _associated conformance 7ImageIO7PNGCgBIV10CodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 7ImageIO7PNGCgBIV10CodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 7ImageIO8SwiftPNGC10CodingKeysOSHAASQ
++ _associated conformance 7ImageIO8SwiftPNGC10CodingKeysOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 7ImageIO8SwiftPNGC10CodingKeysOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 7ImageIO9PNGFormatV10CodingKeys33_21936897E83EEE769785AD92240DB113LLOSHAASQ
++ _associated conformance 7ImageIO9PNGFormatV10CodingKeys33_21936897E83EEE769785AD92240DB113LLOs0D3KeyAAs23CustomStringConvertible
++ _associated conformance 7ImageIO9PNGFormatV10CodingKeys33_21936897E83EEE769785AD92240DB113LLOs0D3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 7ImageIO9PNGHeaderV10CodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLOSHAASQ
++ _associated conformance 7ImageIO9PNGHeaderV10CodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLOs0D3KeyAAs23CustomStringConvertible
++ _associated conformance 7ImageIO9PNGHeaderV10CodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLOs0D3KeyAAs28CustomDebugStringConvertible
++ _associated conformance SC12CGImageErrorLeV10Foundation021_ObjectiveCBridgeableB0SCs0B0
++ _associated conformance SC12CGImageErrorLeV10Foundation13CustomNSErrorSCs0B0
++ _associated conformance SC12CGImageErrorLeV10Foundation21_BridgedStoredNSErrorSC4CodeAcDP_8RawValueSYs17FixedWidthInteger
++ _associated conformance SC12CGImageErrorLeV10Foundation21_BridgedStoredNSErrorSC4CodeAcDP_AC01_bG8Protocol
++ _associated conformance SC12CGImageErrorLeV10Foundation21_BridgedStoredNSErrorSC4CodeAcDP_SY
++ _associated conformance SC12CGImageErrorLeV10Foundation21_BridgedStoredNSErrorSCAC021_ObjectiveCBridgeableB0
++ _associated conformance SC12CGImageErrorLeV10Foundation21_BridgedStoredNSErrorSCAC06CustomF0
++ _associated conformance SC12CGImageErrorLeV10Foundation21_BridgedStoredNSErrorSCSH
++ _associated conformance SC12CGImageErrorLeVSHSCSQ
++ _associated conformance So12CGImageErrorV10Foundation01_B12CodeProtocolSC01_B4TypeAcDP_AC21_BridgedStoredNSError
++ _associated conformance So12CGImageErrorV10Foundation01_B12CodeProtocolSCSQ
++ _associated conformance So12CGImageErrorVSHSCSQ
++ _associated conformance So18CGImageMetadataRefa14CoreFoundation9_CFObjectSCSH
++ _associated conformance So18CGImageMetadataRefaSHSCSQ
++ _associated conformance So19SwiftReaderFeaturesVs10SetAlgebraSCSQ
++ _associated conformance So19SwiftReaderFeaturesVs10SetAlgebraSCs25ExpressibleByArrayLiteral
++ _associated conformance So19SwiftReaderFeaturesVs9OptionSetSCSY
++ _associated conformance So19SwiftReaderFeaturesVs9OptionSetSCs0E7Algebra
++ _crc32_z
++ _get_enum_tag_for_layout_string 7ImageIO14PNGICCPOutcomeO
++ _get_enum_tag_for_layout_string 7ImageIO15PNGTransparencyO
++ _get_enum_tag_for_layout_string 7ImageIO15PNGTransparencyOSg
++ _get_enum_tag_for_layout_string 7ImageIO16PNGPropertyValueO
++ _get_enum_tag_for_layout_string 7ImageIO19PNGColorSpaceRecipeO
++ _get_enum_tag_for_layout_string 7ImageIO20SwiftPNGCanvasUpdateVSg
++ _getpagesize
++ _inflateReset2
++ _kCGImageSourceRequiredDecoderID
++ _objc_msgSend$allKeys
++ _objc_msgSend$environment
++ _objc_msgSend$fileHandleWithStandardError
++ _objc_msgSend$initWithSuiteName:
++ _objc_msgSend$integerForKey:
++ _objc_msgSend$longLongValue
++ _objc_msgSend$processInfo
++ _objc_msgSend$standardUserDefaults
++ _strtol_l
++ _swift_allocateGenericClassMetadata
++ _swift_deallocPartialClassInstance
++ _swift_dynamicCastClass
++ _swift_dynamicCastClassUnconditional
++ _swift_getObjectType
++ _swift_initClassMetadata2
++ _swift_stdlib_random
++ _swift_unexpectedError
++ _swift_unknownObjectRetain
++ _symbolic $s10Foundation18_ErrorCodeProtocolP
++ _symbolic $s10Foundation21_BridgedStoredNSErrorP
++ _symbolic $s7ImageIO0A10ByteSourceP
++ _symbolic $s7ImageIO11FixedLayoutP
++ _symbolic $s7ImageIO13BiggerThanIntP
++ _symbolic $s7ImageIO13SIMDByteTableP
++ _symbolic $s7ImageIO14CFTypeProtocolP
++ _symbolic $s7ImageIO14PNGFilterLanes33_2FC4025A36BA9A08FDF191E1DB8B29D3LLP
++ _symbolic $s7ImageIO15BiggerThan8BitsP
++ _symbolic $s7ImageIO16BiggerThan16BitsP
++ _symbolic $s7ImageIO16BiggerThan32BitsP
++ _symbolic $s7ImageIO16PNGLanePredictor33_2FC4025A36BA9A08FDF191E1DB8B29D3LLP
++ _symbolic $sSt
++ _symbolic $ss10SetAlgebraP
++ _symbolic $ss25ExpressibleByArrayLiteralP
++ _symbolic $ss9OptionSetP
++ _symbolic 6Scalar_____Qz s11SIMDStorageP
++ _symbolic SDySOyXlG
++ _symbolic SS3key______5valuet 7ImageIO16PNGPropertyValueO
++ _symbolic SS_SSt
++ _symbolic SS______t So11CFNumberRefa
++ _symbolic SS_ypt
++ _symbolic Say_____3key______3pngtG 7ImageIO19SwiftPNGInstanceKeyV AA0C3PNGC
++ _symbolic Say_____G 7ImageIO14PNGIDOTSegmentV
++ _symbolic Say_____G 7ImageIO15PNGFrameControlV
++ _symbolic Say_____G 7ImageIO16PNGPropertyTableV5Entry33_0A69BA07A37E73A0302682C21DA5B54ALLV
++ _symbolic Say_____G 7ImageIO18PNGMetadataPayloadV
++ _symbolic Say_____G 7ImageIO8GIFFrameV
++ _symbolic Say_____G6prefix_SS3keyt s5UInt8V
++ _symbolic Say_____GSg 7ImageIO14PNGIDOTSegmentV
++ _symbolic Say_____G_Sb11matchesSRGB_____6intentt s5UInt8V s6UInt32V
++ _symbolic Sd2wx_Sd2wySd2rxSd2rySd2gxSd2gySd2bxSd2bySd5gammat
++ _symbolic Sd2wx_Sd2wySd5gammat
++ _symbolic Sf
++ _symbolic SfSg
++ _symbolic So14NSUserDefaultsC
++ _symbolic So7NSErrorC
++ _symbolic SvSg
++ _symbolic _____ 7ImageIO01vA5ErrorV
++ _symbolic _____ 7ImageIO0A11ReadSessionV
++ _symbolic _____ 7ImageIO0A13IOFeatureFlagO
++ _symbolic _____ 7ImageIO10PNGBlendOpV
++ _symbolic _____ 7ImageIO10SIMDTable1V
++ _symbolic _____ 7ImageIO10SIMDTable2V
++ _symbolic _____ 7ImageIO10SIMDTable3V
++ _symbolic _____ 7ImageIO10SIMDTable4V
++ _symbolic _____ 7ImageIO11GIFColorMapV
++ _symbolic _____ 7ImageIO11PNGUnfilterO
++ _symbolic _____ 7ImageIO11PNGUnfilterO5Paeth33_2FC4025A36BA9A08FDF191E1DB8B29D3LLO
++ _symbolic _____ 7ImageIO11PNGUnfilterO7Average33_2FC4025A36BA9A08FDF191E1DB8B29D3LLO
++ _symbolic _____ 7ImageIO12PNGCICPChunkV
++ _symbolic _____ 7ImageIO12PNGColorTypeO
++ _symbolic _____ 7ImageIO12PNGDisposeOpV
++ _symbolic _____ 7ImageIO12PNGRowFormatV
++ _symbolic _____ 7ImageIO13PNGACTLHeaderV
++ _symbolic _____ 7ImageIO13PNGColorStateV
++ _symbolic _____ 7ImageIO13PNGColorStateV10CodingKeys33_C02DB53E80DA3232BEA157BE4484C2A5LLO
++ _symbolic _____ 7ImageIO13PNGColorspaceV
++ _symbolic _____ 7ImageIO13PNGColorspaceV5FlagsV
++ _symbolic _____ 7ImageIO13PNGInfoReaderV
++ _symbolic _____ 7ImageIO13PNGInfoReaderV17SourceReadFailure33_633FD8F38DDA52D1D09251C1F29C84C2LLV
++ _symbolic _____ 7ImageIO14GIFPluginStateV
++ _symbolic _____ 7ImageIO14GIFPluginStateV10CodingKeys33_654CA446DF7FA809675115B9F9571925LLO
++ _symbolic _____ 7ImageIO14PNGDecoderModeO
++ _symbolic _____ 7ImageIO14PNGICCPOutcomeO
++ _symbolic _____ 7ImageIO14PNGIDOTSegmentV
++ _symbolic _____ 7ImageIO14PNGIDOTSegmentV10CodingKeys33_A5647FF2CB4EF74DC67E3D764E85AB67LLO
++ _symbolic _____ 7ImageIO14SharedValueBox33_B832F40690C695A129CB132D61A91DC2LLC
++ _symbolic _____ 7ImageIO14SwiftGIFPluginC
++ _symbolic _____ 7ImageIO14SwiftGIFReaderC
++ _symbolic _____ 7ImageIO14SwiftPNGCanvasV
++ _symbolic _____ 7ImageIO14SwiftPNGPluginC
++ _symbolic _____ 7ImageIO14SwiftPNGReaderC
++ _symbolic _____ 7ImageIO15GIFCachedCanvasV
++ _symbolic _____ 7ImageIO15GIFPackedReaderV
++ _symbolic _____ 7ImageIO15GIFPackedReaderV9TruncatedV
++ _symbolic _____ 7ImageIO15PNGFrameControlV
++ _symbolic _____ 7ImageIO15PNGParseOptionsV
++ _symbolic _____ 7ImageIO15PNGParseOptionsV10CodingKeys33_F5722E6F542F8DFD3A9068805FCCA25FLLO
++ _symbolic _____ 7ImageIO15PNGStreamLayoutV
++ _symbolic _____ 7ImageIO15PNGStreamLayoutV10CodingKeys33_F5722E6F542F8DFD3A9068805FCCA25FLLO
++ _symbolic _____ 7ImageIO15PNGTextMetadataV
++ _symbolic _____ 7ImageIO15PNGTransparencyO
++ _symbolic _____ 7ImageIO15PNGTransparencyO10CodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLO
++ _symbolic _____ 7ImageIO15PNGTransparencyO13RgbCodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLO
++ _symbolic _____ 7ImageIO15PNGTransparencyO14GrayCodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLO
++ _symbolic _____ 7ImageIO15PNGTransparencyO17PaletteCodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLO
++ _symbolic _____ 7ImageIO15SwiftGlobalInfoC
++ _symbolic _____ 7ImageIO15SwiftReaderBaseC
++ _symbolic _____ 7ImageIO16GIFMetadataStateV
++ _symbolic _____ 7ImageIO16PNGDecodeRequestV
++ _symbolic _____ 7ImageIO16PNGMetadataStateV
++ _symbolic _____ 7ImageIO16PNGPropertyTableV
++ _symbolic _____ 7ImageIO16PNGPropertyTableV5Entry33_0A69BA07A37E73A0302682C21DA5B54ALLV
++ _symbolic _____ 7ImageIO16PNGPropertyTableV8IteratorV
++ _symbolic _____ 7ImageIO16PNGPropertyValueO
++ _symbolic _____ 7ImageIO16PNGRowTransformsV
++ _symbolic _____ 7ImageIO17PNGAnimationStateV
++ _symbolic _____ 7ImageIO17PNGChromaticitiesV
++ _symbolic _____ 7ImageIO18PNGChunkPropertiesV
++ _symbolic _____ 7ImageIO18PNGColorSpaceStateV
++ _symbolic _____ 7ImageIO18PNGMetadataPayloadV
++ _symbolic _____ 7ImageIO18PNGMetadataPayloadV4KindO
++ _symbolic _____ 7ImageIO18PNGNamedColorSpaceO
++ _symbolic _____ 7ImageIO18SwiftGIFGlobalInfoV
++ _symbolic _____ 7ImageIO18SwiftGIFGlobalInfoV9Malformed33_654CA446DF7FA809675115B9F9571925LLV
++ _symbolic _____ 7ImageIO19GIFCompositedCanvasV
++ _symbolic _____ 7ImageIO19PNGColorSpaceRecipeO
++ _symbolic _____ 7ImageIO19SwiftGIFSharedStateV
++ _symbolic _____ 7ImageIO19SwiftPNGBlockResult33_1AC9F3F0B0A96FB8917484F545CD527CLLV
++ _symbolic _____ 7ImageIO19SwiftPNGInstanceKeyV
++ _symbolic _____ 7ImageIO19SwiftPNGSharedStateV
++ _symbolic _____ 7ImageIO19SwiftReadPluginBaseC
++ _symbolic _____ 7ImageIO19SwiftReadPluginBaseC10CodingKeysV
++ _symbolic _____ 7ImageIO20SendableUserDefaults33_31574E5E26720F30074079416C2BF417LLC
++ _symbolic _____ 7ImageIO20SwiftPNGCanvasUpdateV
++ _symbolic _____ 7ImageIO24SwiftReaderConfigurationV
++ _symbolic _____ 7ImageIO7GIFScanV
++ _symbolic _____ 7ImageIO7PNGCgBIV
++ _symbolic _____ 7ImageIO7PNGCgBIV10CodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLO
++ _symbolic _____ 7ImageIO7PNGICCPO
++ _symbolic _____ 7ImageIO7PNGICCPO13RecentProfile33_01D09C8763D9F5040CCBABB6E215ACD7LLV
++ _symbolic _____ 7ImageIO7PNGInfoV
++ _symbolic _____ 7ImageIO8GIFFrameV
++ _symbolic _____ 7ImageIO8SwiftGIFC
++ _symbolic _____ 7ImageIO8SwiftGIFC6FieldsV
++ _symbolic _____ 7ImageIO8SwiftPNGC
++ _symbolic _____ 7ImageIO8SwiftPNGC10CodingKeysO
++ _symbolic _____ 7ImageIO9PNGFormatV
++ _symbolic _____ 7ImageIO9PNGFormatV10CodingKeys33_21936897E83EEE769785AD92240DB113LLO
++ _symbolic _____ 7ImageIO9PNGHeaderV
++ _symbolic _____ 7ImageIO9PNGHeaderV10CodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLO
++ _symbolic _____ SC12CGImageErrorLeV
++ _symbolic _____ So12CGImageErrorV
++ _symbolic _____ So19SwiftReaderFeaturesV
++ _symbolic _____ s12StaticStringV
++ _symbolic _____ s13OpaquePointerV
++ _symbolic _____ s5UInt8V
++ _symbolic _____ s6UInt16V
++ _symbolic _____ s6UInt64V
++ _symbolic _____1x_AA1y_____4unittSg s6UInt32V s5UInt8V
++ _symbolic _____3key______3pngt 7ImageIO19SwiftPNGInstanceKeyV AA0C3PNGC
++ _symbolic _____4base_Say_____G10colorTableSi4lastt 7ImageIO19PNGColorSpaceRecipeO s5UInt8V
++ _symbolic _____5width_AA6heighttSg s6UInt32V
++ _symbolic _____9primaries_AA8transferAA6matrixAA9fullRanget s5UInt8V
++ _symbolic _____Sg 7ImageIO11GIFColorMapV
++ _symbolic _____Sg 7ImageIO12PNGCICPChunkV
++ _symbolic _____Sg 7ImageIO14SwiftPNGCanvasV
++ _symbolic _____Sg 7ImageIO15GIFCachedCanvasV
++ _symbolic _____Sg 7ImageIO15PNGTransparencyO
++ _symbolic _____Sg 7ImageIO17PNGAnimationStateV
++ _symbolic _____Sg 7ImageIO17PNGChromaticitiesV
++ _symbolic _____Sg 7ImageIO19PNGColorSpaceRecipeO
++ _symbolic _____Sg 7ImageIO19SwiftPNGInstanceKeyV
++ _symbolic _____Sg 7ImageIO20SwiftPNGCanvasUpdateV
++ _symbolic _____Sg 7ImageIO7GIFScanV
++ _symbolic _____Sg 7ImageIO7PNGCgBIV
++ _symbolic _____Sg 7ImageIO8SwiftGIFC
++ _symbolic _____Sg s5Int16V
++ _symbolic _____Sg s5Int32V
++ _symbolic _____Sg s6UInt16V
++ _symbolic _____Sg s6UInt32V
++ _symbolic _____Sg s6UInt64V
++ _symbolic _____Sg s7RawSpanV
++ _symbolic ______A2At s6UInt16V
++ _symbolic ______So8NSNumberCt So11CFStringRefa
++ _symbolic ______p 10Foundation15ContiguousBytesP
++ _symbolic _____ySDySOyXlGG 15Synchronization5MutexVAARi_zrlE
++ _symbolic _____ySOyXlG s18_DictionaryStorageC
++ _symbolic _____ySS3key______5valuetG s23_ContiguousArrayStorageC 7ImageIO16PNGPropertyValueO
++ _symbolic _____ySS_yptG s23_ContiguousArrayStorageC
++ _symbolic _____ySSypG s18_DictionaryStorageC
++ _symbolic _____ySay_____G6prefix_SS3keytG s23_ContiguousArrayStorageC s5UInt8V
++ _symbolic _____ySay_____GG s16IndexingIteratorV 7ImageIO16PNGPropertyTableV5Entry33_0A69BA07A37E73A0302682C21DA5B54ALLV
++ _symbolic _____ySay_____GSbG s18_DictionaryStorageC s5UInt8V
++ _symbolic _____ySdG s23_ContiguousArrayStorageC
++ _symbolic _____ySnySiGG s23_ContiguousArrayStorageC
++ _symbolic _____ySuG s11_SetStorageC
++ _symbolic _____y_____3key______3pngtG s23_ContiguousArrayStorageC 7ImageIO19SwiftPNGInstanceKeyV AC0F3PNGC
++ _symbolic _____y_____G 7ImageIO14SharedValueBox33_B832F40690C695A129CB132D61A91DC2LLC AA19SwiftGIFSharedStateV
++ _symbolic _____y_____G 7ImageIO14SharedValueBox33_B832F40690C695A129CB132D61A91DC2LLC AA19SwiftPNGSharedStateV
++ _symbolic _____y_____G s11UniqueArrayVsRi_zrlE s5UInt8V
++ _symbolic _____y_____G s22KeyedDecodingContainerV 7ImageIO13PNGColorStateV10CodingKeys33_C02DB53E80DA3232BEA157BE4484C2A5LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 7ImageIO14GIFPluginStateV10CodingKeys33_654CA446DF7FA809675115B9F9571925LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 7ImageIO14PNGIDOTSegmentV10CodingKeys33_A5647FF2CB4EF74DC67E3D764E85AB67LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 7ImageIO15PNGParseOptionsV10CodingKeys33_F5722E6F542F8DFD3A9068805FCCA25FLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 7ImageIO15PNGStreamLayoutV10CodingKeys33_F5722E6F542F8DFD3A9068805FCCA25FLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 7ImageIO15PNGTransparencyO10CodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 7ImageIO15PNGTransparencyO13RgbCodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 7ImageIO15PNGTransparencyO14GrayCodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 7ImageIO15PNGTransparencyO17PaletteCodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 7ImageIO19SwiftReadPluginBaseC10CodingKeysV
++ _symbolic _____y_____G s22KeyedDecodingContainerV 7ImageIO7PNGCgBIV10CodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 7ImageIO8SwiftPNGC10CodingKeysO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 7ImageIO9PNGFormatV10CodingKeys33_21936897E83EEE769785AD92240DB113LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 7ImageIO9PNGHeaderV10CodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 7ImageIO13PNGColorStateV10CodingKeys33_C02DB53E80DA3232BEA157BE4484C2A5LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 7ImageIO14GIFPluginStateV10CodingKeys33_654CA446DF7FA809675115B9F9571925LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 7ImageIO14PNGIDOTSegmentV10CodingKeys33_A5647FF2CB4EF74DC67E3D764E85AB67LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 7ImageIO15PNGParseOptionsV10CodingKeys33_F5722E6F542F8DFD3A9068805FCCA25FLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 7ImageIO15PNGStreamLayoutV10CodingKeys33_F5722E6F542F8DFD3A9068805FCCA25FLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 7ImageIO15PNGTransparencyO10CodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 7ImageIO15PNGTransparencyO13RgbCodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 7ImageIO15PNGTransparencyO14GrayCodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 7ImageIO15PNGTransparencyO17PaletteCodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 7ImageIO19SwiftReadPluginBaseC10CodingKeysV
++ _symbolic _____y_____G s22KeyedEncodingContainerV 7ImageIO7PNGCgBIV10CodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 7ImageIO8SwiftPNGC10CodingKeysO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 7ImageIO9PNGFormatV10CodingKeys33_21936897E83EEE769785AD92240DB113LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 7ImageIO9PNGHeaderV10CodingKeys33_633FD8F38DDA52D1D09251C1F29C84C2LLO
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 7ImageIO15PNGFrameControlV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 7ImageIO16PNGPropertyTableV5Entry33_0A69BA07A37E73A0302682C21DA5B54ALLV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 7ImageIO18PNGMetadataPayloadV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 7ImageIO7PNGICCPO13RecentProfile33_01D09C8763D9F5040CCBABB6E215ACD7LLV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 7ImageIO8GIFFrameV
++ _symbolic _____y_____G s5SIMD4V s5UInt8V
++ _symbolic _____y_____G s5SIMD4V s6UInt64V
++ _symbolic _____y_____G s5SIMD8V s5UInt8V
++ _symbolic _____y_____G s5SIMD8V s6UInt32V
++ _symbolic _____y_____G s6SIMD16V s5UInt8V
++ _symbolic _____y_____G s6SIMD16V s6UInt16V
++ _symbolic _____y_____G_A2Ct s6SIMD16V s5UInt8V
++ _symbolic _____y_____G_A3Ct s6SIMD16V s5UInt8V
++ _symbolic _____y_____G_ACt s6SIMD16V s5UInt8V
++ _symbolic _____y_____So8NSNumberCG s18_DictionaryStorageC So11CFStringRefa
++ _symbolic _____y__________G s18_DictionaryStorageC So12CGImageErrorV s5Int32V
++ _symbolic _____y__________G s18_DictionaryStorageC s5Int32V So12CGImageErrorV
++ _symbolic _____y___________tG s23_ContiguousArrayStorageC So12CGImageErrorV s5Int32V
++ _symbolic _____y___________tG s23_ContiguousArrayStorageC s5Int32V So12CGImageErrorV
++ _type_layout_string 7ImageIO01vA5ErrorV
++ _type_layout_string 7ImageIO10SIMDTable1V
++ _type_layout_string 7ImageIO10SIMDTable2V
++ _type_layout_string 7ImageIO10SIMDTable3V
++ _type_layout_string 7ImageIO10SIMDTable4V
++ _type_layout_string 7ImageIO11GIFColorMapV
++ _type_layout_string 7ImageIO12PNGCICPChunkV
++ _type_layout_string 7ImageIO12PNGDisposeOpV
++ _type_layout_string 7ImageIO12PNGRowFormatV
++ _type_layout_string 7ImageIO13PNGACTLHeaderV
++ _type_layout_string 7ImageIO13PNGColorStateV
++ _type_layout_string 7ImageIO13PNGColorspaceV
++ _type_layout_string 7ImageIO13PNGColorspaceV5FlagsV
++ _type_layout_string 7ImageIO14GIFPluginStateV
++ _type_layout_string 7ImageIO14PNGICCPOutcomeO
++ _type_layout_string 7ImageIO14PNGIDOTSegmentV
++ _type_layout_string 7ImageIO14SwiftPNGCanvasV
++ _type_layout_string 7ImageIO15GIFCachedCanvasV
++ _type_layout_string 7ImageIO15PNGFrameControlV
++ _type_layout_string 7ImageIO15PNGParseOptionsV
++ _type_layout_string 7ImageIO15PNGStreamLayoutV
++ _type_layout_string 7ImageIO15PNGTextMetadataV
++ _type_layout_string 7ImageIO15PNGTransparencyO
++ _type_layout_string 7ImageIO16GIFMetadataStateV
++ _type_layout_string 7ImageIO16PNGDecodeRequestV
++ _type_layout_string 7ImageIO16PNGMetadataStateV
++ _type_layout_string 7ImageIO16PNGPropertyTableV
++ _type_layout_string 7ImageIO16PNGPropertyTableV5Entry33_0A69BA07A37E73A0302682C21DA5B54ALLV
++ _type_layout_string 7ImageIO16PNGPropertyTableV8IteratorV
++ _type_layout_string 7ImageIO16PNGPropertyValueO
++ _type_layout_string 7ImageIO16PNGRowTransformsV
++ _type_layout_string 7ImageIO17PNGAnimationStateV
++ _type_layout_string 7ImageIO17PNGChromaticitiesV
++ _type_layout_string 7ImageIO18PNGChunkPropertiesV
++ _type_layout_string 7ImageIO18PNGColorSpaceStateV
++ _type_layout_string 7ImageIO18PNGMetadataPayloadV
++ _type_layout_string 7ImageIO19GIFCompositedCanvasV
++ _type_layout_string 7ImageIO19PNGColorSpaceRecipeO
++ _type_layout_string 7ImageIO19SwiftGIFSharedStateV
++ _type_layout_string 7ImageIO19SwiftPNGBlockResult33_1AC9F3F0B0A96FB8917484F545CD527CLLV
++ _type_layout_string 7ImageIO19SwiftPNGInstanceKeyV
++ _type_layout_string 7ImageIO19SwiftPNGSharedStateV
++ _type_layout_string 7ImageIO19SwiftReadPluginBaseC10CodingKeysV
++ _type_layout_string 7ImageIO20SwiftPNGCanvasUpdateV
++ _type_layout_string 7ImageIO24SwiftReaderConfigurationV
++ _type_layout_string 7ImageIO7GIFScanV
++ _type_layout_string 7ImageIO7PNGCgBIV
++ _type_layout_string 7ImageIO7PNGICCPO13RecentProfile33_01D09C8763D9F5040CCBABB6E215ACD7LLV
++ _type_layout_string 7ImageIO8GIFFrameV
++ _type_layout_string 7ImageIO8SwiftGIFC6FieldsV
++ _type_layout_string 7ImageIO9PNGFormatV
++ _type_layout_string 7ImageIO9PNGHeaderV
++ _type_layout_string SC12CGImageErrorLeV
++ _type_layout_string So19SwiftReaderFeaturesV
+- GCC_except_table109
+- GCC_except_table119
+- GCC_except_table139
+- GCC_except_table148
+- GCC_except_table154
+- GCC_except_table159
+- GCC_except_table161
+- GCC_except_table163
+- GCC_except_table166
+- GCC_except_table168
+- GCC_except_table171
+- GCC_except_table175
+- GCC_except_table181
+- GCC_except_table186
+- GCC_except_table187
+- GCC_except_table197
+- GCC_except_table211
+- GCC_except_table213
+- GCC_except_table215
+- GCC_except_table220
+- GCC_except_table227
+- GCC_except_table230
+- GCC_except_table234
+- GCC_except_table235
+- GCC_except_table241
+- GCC_except_table244
+- GCC_except_table254
+- GCC_except_table255
+- GCC_except_table258
+- GCC_except_table259
+- GCC_except_table273
+- GCC_except_table276
+- GCC_except_table295
+- __Z15IIOSkipMetadataP13IIODictionary
+- __Z19IIOSkipXMP_and_IPTCP13IIODictionary
+- __Z38IIOMetadataFlagsFromImageSourceOptionsP13IIODictionary
+- __ZN13IIODictionary11containsKeyEPK10__CFString
+- __ZN13IIODictionary11containsKeyEPKc
+- __ZN13IIODictionary13getBoolForKeyEPK10__CFString
+- __ZN13IIODictionary13getBoolForKeyEPKc
+- __ZN13IIODictionary14getFloatForKeyEPK10__CFString
+- __ZN13IIODictionary14getGroupForKeyEPK10__CFStringb
+- __ZN13IIODictionary15getDoubleForKeyEPK10__CFString
+- __ZN13IIODictionary15getObjectForKeyEPK10__CFString
+- __ZN13IIODictionary15getObjectForKeyEPKc
+- __ZN13IIODictionary15getUint32ForKeyEPK10__CFString
+- __ZN13IIODictionary15getUint32ForKeyEPKc
+- __ZN13IIODictionary15getUint64ForKeyEPK10__CFString
+- __ZN13IIODictionary15getUint64ForKeyEPKc
+- __ZN13IIODictionary16containsKeyGroupEPK10__CFStringS2_
+- __ZN13IIODictionary16getBoolFromValueEPKv
+- __ZN13IIODictionary18getBoolForKeyGroupEPK10__CFStringS2_
+- __ZN13IIODictionary19getFloatForKeyGroupEPK10__CFStringS2_
+- __ZN13IIODictionary20getDoubleForKeyGroupEPK10__CFStringS2_
+- __ZN13IIODictionary20getObjectForKeyGroupEPK10__CFStringS2_
+- __ZN13IIODictionary20getObjectForKeyGroupEPKcS1_
+- __ZN13IIODictionary20getUint32ForKeyGroupEPK10__CFStringS2_
+- __ZN13IIODictionary21getArrayObjectForPathEPK10__CFString
+- __ZN13IIODictionary21getArrayObjectForPathEPKc
+- __ZN13IIODictionary26getFloatFromRationalForKeyEPK10__CFString
+- __ZN13IIODictionary27getDoubleFromRationalForKeyEPK10__CFString
+- __ZN13IIODictionary33getArrayObjectForPathWithIndexingEPK10__CFString
+- __ZN13IIODictionary8getCountEv
+- __ZN13IIODictionaryD0Ev
+- __ZN13IIODictionaryD2Ev
+- __ZN13IIOSubsamplerD0Ev
+- __ZN13IIOSubsamplerD1Ev
+- __ZTI13IIODictionary
+- __ZTI13IIOSubsampler
+- __ZTS13IIODictionary
+- __ZTS13IIOSubsampler
+- __ZTV13IIODictionary
+- __ZTV13IIOSubsampler
+CStrings:
++ "*** ERROR: 'kCGImageSourceTypeIdentifierHint:%s' is not an image format\n"
++ "*** ERROR: 8-byte pixel rowBytes overflow (width=%u)\n"
++ "*** ERROR: extractHintOptions called with a hint already set\n"
++ "*** ERROR: invalid options: kCGImageSourceRequiredDecoderID is not a 32-bit CFNumberRef\n"
++ "*** ERROR: ❌ 'kCGImageSourceTypeIdentifierHint' is ignored when 'kCGImageSourceRequiredDecoderID' is also specified\n"
++ "*** ERROR: ❌ unknown decoder ID 'kCGImageSourceRequiredDecoderID:0x%08X'\n"
++ "*** IOSurface rowBytes %zu can't hold %u bytes a row\n"
++ "*** image block can't hold %u pixels of %u bytes a row (rb:%u)\n"
++ "CGImageSourceSetCodecComparisonTelemetryHandler"
++ "COMPARISON START id=%016llx primary=%c%c%c%c alternate=%c%c%c%c index=%zu"
++ "COMPARISON STOP id=%016llx"
++ "DecoderComparison"
++ "DecoderComparisonTelemetry"
++ "DecoderComparisons"
++ "Fatal error"
++ "IIOLogBlockDecodeError"
++ "IIO_FAULT_INJECT"
++ "ImageIO/SwiftPNG+Metadata.swift"
++ "ImageIO/SwiftReadPluginBase.swift"
++ "ImageIO/SwiftReaderBase.swift"
++ "ImageIO: %{public}s=%{public}s, comparisons skipped."
++ "ImageIO: IIO_FAULT_INJECT set for testing purposes, don't upload telemetry"
++ "ImageIO: decoder comparison of animated images limited to the first %{public}llu frames."
++ "ImageIO: decoder comparison results will be uploaded as telemetry."
++ "ImageIO: decoder comparison sample rate is 0, comparisons skipped."
++ "ImageIO: decoder comparison sample rate set to 1/%{public}llu."
++ "ImageIO_Comparison_Animated_Frames_End_Index"
++ "ImageIO_Comparison_Sample_Rate"
++ "No valid PNG format"
++ "Not a parsed PNG datastream"
++ "PreferSwiftGIFDecoder"
++ "PreferSwiftPNGDecoder"
++ "PreferSwiftPSDDecoder"
++ "RegisterSwiftGIFDecoder"
++ "RegisterSwiftPNGDecoder"
++ "RegisterSwiftPSDDecoder"
++ "[IIODecoderComparison]"
++ "[diag] altsource: no shareable handle, copying input data"
++ "[diag] altsource: reopened URL (no mem copy)"
++ "[diag] altsource: shared CFData (no copy)"
++ "[diag] hook entered: primaryDecoder=%c%c%c%c primaryImage=%p"
++ "[diag] proceeding: altImage=%p -> calling report"
++ "[diag] skip: alt decoder '%c%c%c%c' not registered on this platform"
++ "[diag] skip: decode not complete (status=%d)"
++ "[diag] skip: frame %zu of %zu is ≥ end index %zu"
++ "[diag] skip: no iSource"
++ "[diag] skip: not sampled this time"
++ "[diag] skip: primaryImage==null"
++ "[error] skip: decoder '%c%c%c%c' is paired with itself -- table bug"
++ "[error] skip: format 0x%{public}s has no sampler slot -- table bug"
++ "allocate(blocks:plugin:range:)"
++ "alternateDecoder"
++ "animatedFramesEndIndex"
++ "bitDepth"
++ "color"
++ "colorType"
++ "colorspaceComputed"
++ "com.apple.imageio.codec-comparison.v1"
++ "createUnpremultipliedPNG"
++ "decodePassDropsTransparency"
++ "decodeSubsampledBlock(_:source:output:originY:height:geometry:frameIndex:formatBGRx8:premultiply:)"
++ "decodedAlphaInfo"
++ "decodedBitsPerComponent"
++ "decodedBitsPerPixel"
++ "decodedByteOrder"
++ "decodedNumberOfChannels"
++ "deinit"
++ "destMaxPixelSize"
++ "differsColorSpace"
++ "differsDimensions"
++ "differsProperties"
++ "disableParallelDecode"
++ "expandIndexedToRGB"
++ "extractHintOptions"
++ "faultInjectionEnvSet"
++ "firstFrameHidden"
++ "grayGamma22"
++ "handOver(blocks:plugin:range:policy:decodesIntoIOSurface:)"
++ "hasAnimationControl"
++ "hostDisablesIDOTParallelDecode"
++ "hostDisablesSubsampling"
++ "iio_xpc_plugin_data_sgif"
++ "iio_xpc_plugin_data_spng"
++ "iio_xpc_plugin_data_swift"
++ "incorrect data check"
++ "inputBitsPerComponent"
++ "inputBitsPerPixel"
++ "inputNumberOfChannels"
++ "isThumbnailDecode"
++ "kCGImageSourceRequiredDecoderID"
++ "layout"
++ "options"
++ "originalIsIndexed"
++ "run(blocks:plugin:range:decodesIntoIOSurface:decode:)"
++ "sequenceNumberAfterInfo"
++ "sessionHasFrameTable"
++ "sessionReachesFrameOffset"
++ "shape(_:pixel:width:rows:rowBytes:request:)"
++ "subsampleBlock(_:source:output:originY:height:geometry:frameIndex:formatBGRx8:premultiply:)"
++ "subsampleRows"
++ "transformedColorType"
++ "viaTelemetryHandler"
++ "virtual OSStatus SwiftReadPlugin::decodeImageImp(IIODecodeParameter *, IIOImageType, IOSurfaceRef *, CVPixelBufferRef *, CGImageBlockSetRef *)"
+- "*** ERROR: 'kCGImageSourceTypeIdentifierHint:%s' is not specifing image format\n"
+- "*** ERROR: ❌ '%s' is using 'kCGImageSourceTypeIdentifierHint:%s' - as a hint for an image file format?\n"
+- "subsample"
+```

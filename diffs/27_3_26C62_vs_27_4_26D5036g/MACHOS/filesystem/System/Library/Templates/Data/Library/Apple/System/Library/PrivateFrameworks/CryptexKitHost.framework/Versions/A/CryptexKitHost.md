@@ -1,0 +1,186 @@
+## CryptexKitHost
+
+> `/System/Library/Templates/Data/Library/Apple/System/Library/PrivateFrameworks/CryptexKitHost.framework/Versions/A/CryptexKitHost`
+
+### Sections with Same Size but Changed Content
+
+- `__TEXT.__const`
+- `__TEXT.__cstring`
+- `__TEXT.__constg_swiftt`
+- `__TEXT.__swift5_typeref`
+- `__TEXT.__swift5_fieldmd`
+- `__TEXT.__swift5_proto`
+- `__TEXT.__swift5_types`
+- `__TEXT.__swift5_capture`
+- `__TEXT.__swift_as_entry`
+- `__TEXT.__swift_as_ret`
+- `__TEXT.__swift_as_cont`
+- `__TEXT.__swift5_builtin`
+- `__TEXT.__swift5_mpenum`
+- `__TEXT.__swift5_protos`
+- `__TEXT.__swift5_assocty`
+- `__TEXT.__swift5_types2`
+- `__TEXT.__unwind_info`
+- `__TEXT.__eh_frame`
+- `__DATA_CONST.__const`
+- `__AUTH_CONST.__const`
+- `__AUTH.__objc_data`
+- `__AUTH.__data`
+- `__DATA.__data`
+
+```diff
+
+-761.60.9.0.0
++761.80.8.0.0
+   __TEXT.__text: 0x702c0
+   __TEXT.__objc_methlist: 0x7ac
+   __TEXT.__const: 0x7600
+Symbols:
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstall.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallAp.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallApFtab.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallApImg3.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallApImg4.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallApImg4Local.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallBaseband.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallBundle.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallCrypto.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallHttp.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallLock.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallLog.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallPlatform.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallRequest.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallSso.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallSsoAuthSvcs.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallSsoCommon.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallSupport.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallTag.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallVinyl.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(BbfwReader.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(DERDecoder.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(Image3.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(base64.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(error.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(hashop.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(ioapi.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(parse_raw_response.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(session.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(sha1.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(submit.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.4.Internal.sdk/usr/local/lib/libauthinstall_static.a(unzip.o)
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/Cryptex+BootstrapOptions.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/Cryptex+InstallOptions.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/Cryptex+InstallRemotely.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/Cryptex.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/CryptexAsset.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/CryptexBulkInstall.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/CryptexBundle.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/CryptexCore.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/CryptexDependency.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/CryptexDevice.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/CryptexIdentity+Remote.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/CryptexIdentity.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/CryptexInfo.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/CryptexKitHost.swiftmodule
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/CryptexKitHost_vers.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/CryptexNonce.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/CryptexPersonalizationService.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/CryptexPersonalizeOptions.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/CryptexRemoteDevice.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/CryptexTrustOptions.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/CryptexType.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/CryptexUninstallOptions.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/CryptexVersion.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/Errors.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/Logger+init.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/RawCryptex.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/RawRemoteDevice.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/RawRemoteService.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/SendableXPCObj.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/cf.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/cryptex_attr_t.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/cryptex_identity_t.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/cryptex_remote_service_nonce_attrs.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/cryptex_remote_service_nonce_t.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/cryptex_signing_service_flags_t.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/darwin_version.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/img4_chip_instance_t.o
++ /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E/img4_nonce_t.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstall.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallAp.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallApFtab.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallApImg3.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallApImg4.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallApImg4Local.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallBaseband.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallBundle.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallCrypto.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallHttp.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallLock.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallLog.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallPlatform.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallRequest.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallSso.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallSsoAuthSvcs.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallSsoCommon.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallSupport.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallTag.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(AMAuthInstallVinyl.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(BbfwReader.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(DERDecoder.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(Image3.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(base64.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(error.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(hashop.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(ioapi.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(parse_raw_response.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(session.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(sha1.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(submit.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.Internal.sdk/usr/local/lib/libauthinstall_static.a(unzip.o)
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/Cryptex+BootstrapOptions.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/Cryptex+InstallOptions.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/Cryptex+InstallRemotely.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/Cryptex.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/CryptexAsset.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/CryptexBulkInstall.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/CryptexBundle.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/CryptexCore.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/CryptexDependency.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/CryptexDevice.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/CryptexIdentity+Remote.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/CryptexIdentity.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/CryptexInfo.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/CryptexKitHost.swiftmodule
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/CryptexKitHost_vers.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/CryptexNonce.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/CryptexPersonalizationService.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/CryptexPersonalizeOptions.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/CryptexRemoteDevice.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/CryptexTrustOptions.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/CryptexType.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/CryptexUninstallOptions.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/CryptexVersion.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/Errors.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/Logger+init.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/RawCryptex.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/RawRemoteDevice.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/RawRemoteService.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/SendableXPCObj.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/cf.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/cryptex_attr_t.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/cryptex_identity_t.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/cryptex_remote_service_nonce_attrs.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/cryptex_remote_service_nonce_t.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/cryptex_signing_service_flags_t.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/darwin_version.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/img4_chip_instance_t.o
+- /AppleInternal/Library/BuildRoots/<BUILDROOT>/Library/Caches/com.apple.xbs/TemporaryDirectory.<TMP>/Binaries/libcryptex_host_libraries/install/TempContent/Objects/libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E/img4_nonce_t.o
+CStrings:
++ "761.80.8"
++ "@(#)VERSION:Darwin Cryptex Host Framework Version 1.0.0: Fri Dec  4 23:35:45 PST 2026; root:libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E"
++ "Darwin Cryptex Host Framework Version 1.0.0: Fri Dec  4 23:35:45 PST 2026; root:libcryptex_host_libraries-761.80.8~100/CryptexKitHost/RELEASE_ARM64E"
+- "761.60.9"
+- "@(#)VERSION:Darwin Cryptex Host Framework Version 1.0.0: Sat Nov 14 19:31:13 PST 2026; root:libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E"
+- "Darwin Cryptex Host Framework Version 1.0.0: Sat Nov 14 19:31:13 PST 2026; root:libcryptex_host_libraries-761.60.9~63/CryptexKitHost/RELEASE_ARM64E"
+```

@@ -1,0 +1,87 @@
+## WorkflowKit
+
+> `FileSystem/System/iOSSupport/System/Library/PrivateFrameworks/WorkflowKit.framework/Versions/Current/Resources/Localizable.loctable`
+
+```diff
+
+ en.Closed any of %lu apps (Pluralization).format_key.one = "Closed %lu app"
+ en.Closed any of %lu apps (Pluralization).format_key.other = "Closed any of %lu apps"
+ en.Closes the specified screen. = "Closes the specified screen."
+-en.CloudApp URL = "CloudApp URL"
+-en.CloudApp URLs (Default Output Name) = "CloudApp URLs"
+ en.Comment (Action Name) = "Comment"
+ en.Comment (WFCommentActionText) = "Comment"
+ en.Communication = "Communication"
+
+ en.Contacts (WFAskForType) = "Contacts"
+ en.Containing ‘%@’ = "Containing ‘%@’"
+ en.Content (Text) = "Content"
+-en.Content (WFInput) = "Content"
+ en.Content Rating (Content Property Name) = "Content Rating"
+ en.Continue (WFNoInputBehavior) = "Continue"
+ en.Continue Syncing = "Continue Syncing"
+
+ en.Limit (ContentItemFilter) = "Limit"
+ en.Link File = "File"
+ en.Link Message = "Message"
+-en.Link Privacy (WFCloudAppPrivacyType) = "Link Privacy"
+ en.List = "List"
+ en.List Name = "List Name"
+ en.Lists (plural) = "Lists"
+
+ en.Previously this shortcut was allowed to share %1$@. = "Previously this shortcut was allowed to share %1$@."
+ en.Price (Content Property Name) = "Price"
+ en.Privacy = "Privacy"
+-en.Private (WFCloudAppPrivacyType) = "Private"
+ en.Prompt (WFMenuPrompt) = "Prompt"
+ en.Property = "Property"
+-en.Public (WFCloudAppPrivacyType) = "Public"
+ en.QR Code = "QR Code"
+ en.Quick Actions = "Quick Actions"
+ en.RSS = "RSS"
+
+ en.Search Result = "Search Result"
+ en.Select App = "Select App"
+ en.Select an app = "Select an app"
+-en.Send via Messenger (Action Name) = "Send via Messenger"
+ en.Sender = "Sender"
+-en.Sends the input via Facebook Messenger = "Sends the input via Facebook Messenger"
+ en.Set ${WFHomeTriggerActionSets} = "Set ${WFHomeTriggerActionSets}"
+ en.Set ${WFHomeTriggerActionSets} in ${WFHome} = "Set ${WFHomeTriggerActionSets} in ${WFHome}"
+ en.Set ${entity} to ${value} = "Set ${entity} to ${value}"
+
+ en.The automation “%@” is not supported on %@. = "The automation “%@” is not supported on %@."
+ en.The automation “%@” is not supported on this device. = "The automation “%@” is not supported on this device."
+ en.The destination app for this shortcut’s output could not be determined. = "The destination app for this shortcut’s output could not be determined."
++en.The drive isn’t connected. = "The drive isn’t connected."
+ en.The gallery is not available right now. = "The gallery is not available right now."
+ en.The input = "The input"
+ en.The input to pass to the shortcut. = "The input to pass to the shortcut."
+
+ en.The selected setting state = "The selected setting state"
+ en.The shortcut could not be downloaded. = "The shortcut could not be downloaded."
+ en.The shortcut could not be run because an action could not be found. = "The shortcut could not be run because an action could not be found."
++en.The shortcut couldn’t continue because a dialog couldn’t be presented. = "The shortcut couldn’t continue because a dialog couldn’t be presented."
+ en.The shortcut “%@” was received from someone you know, but it cannot be opened because Private Sharing is disabled in your Shortcuts preferences. = "The shortcut “%@” was received from someone you know, but it cannot be opened because Private Sharing is disabled in your Shortcuts preferences."
+ en.The shortcut “%@” was received from someone you know, but it cannot be opened because Private Sharing is disabled in your Shortcuts settings. = "The shortcut “%@” was received from someone you know, but it cannot be opened because Private Sharing is disabled in your Shortcuts settings."
+ en.The shortcut’s result = "The shortcut’s result"
+
+ en.Update Now = "Update Now"
+ en.Update Privacy Settings = "Update Privacy Settings"
+ en.Update Shortcuts = "Update Shortcuts"
+-en.Upload ${WFInput} (Parameter Summary) = "Upload ${WFInput}"
+-en.Upload to CloudApp (Action Name) = "Upload to CloudApp"
+-en.Uploads the input to CloudApp and returns the CloudApp URL. = "Uploads the input to CloudApp and returns the CloudApp URL."
+ en.Use Model Cannot Be Run = "Use Model Cannot Be Run"
+ en.User requested shortcut exit. = "User requested shortcut exit."
+ en.User’s Current Location = "Current Location"
+
+ en.loop|while|for = "loop|while|for"
+ en.mail = "mail"
+ en.message = "message"
+-en.messenger|facebook|fb|send|text|gif|image|video = "messenger|facebook|fb|send|text|gif|image|video"
+ en.microseconds (Pluralization).NSStringLocalizedFormatKey = "%#@format_key@"
+ en.microseconds (Pluralization).format_key.NSStringFormatSpecTypeKey = "NSStringPluralRuleType"
+ en.microseconds (Pluralization).format_key.NSStringFormatValueTypeKey = "d"
+
+```
