@@ -1,0 +1,16 @@
+## mdworker
+
+> `/System/Library/Frameworks/CoreServices.framework/Versions/Current/Frameworks/Metadata.framework/Versions/A/Support/mdworker`
+
+### Sections with Same Size but Changed Content
+
+- `__TEXT.__const`
+
+```diff
+
+-2465.2.13.400.0
++2465.3.1.0.0
+   __TEXT.__text: 0x46e68
+   __TEXT.__auth_stubs: 0x2a50
+   __TEXT.__objc_stubs: 0x21c0
+```

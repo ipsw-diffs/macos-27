@@ -1,0 +1,101 @@
+## CipherML
+
+> `/System/Library/PrivateFrameworks/CipherML.framework/Versions/A/CipherML`
+
+```diff
+
+-383.60.4.0.0
+-  __TEXT.__text: 0x1f2c74
++383.80.2.0.0
++  __TEXT.__text: 0x1f2ee0
+   __TEXT.__objc_methlist: 0x145c
+-  __TEXT.__const: 0x13d70
++  __TEXT.__const: 0x13d90
+   __TEXT.__cstring: 0x3776
+   __TEXT.__oslogstring: 0x364b
+   __TEXT.__gcc_except_tab: 0x53c
+-  __TEXT.__swift5_typeref: 0x3dc0
++  __TEXT.__swift5_typeref: 0x3de6
+   __TEXT.__constg_swiftt: 0x3890
+-  __TEXT.__swift5_reflstr: 0x2f14
+-  __TEXT.__swift5_fieldmd: 0x3b58
++  __TEXT.__swift5_reflstr: 0x2f44
++  __TEXT.__swift5_fieldmd: 0x3b70
+   __TEXT.__swift5_builtin: 0xf0
+   __TEXT.__swift5_assocty: 0x540
+   __TEXT.__swift5_proto: 0xe90
+
+   __TEXT.__swift5_mpenum: 0x50
+   __TEXT.__swift5_protos: 0x28
+   __TEXT.__unwind_info: 0x9f98
+-  __TEXT.__eh_frame: 0x13f24
++  __TEXT.__eh_frame: 0x13f54
+   __TEXT.__objc_stubs: 0x0
+   __TEXT.__auth_stubs: 0x0
+   __TEXT.__objc_classname: 0x0
+
+   __DATA_CONST.__got: 0x980
+   __AUTH_CONST.__const: 0x6f50
+   __AUTH_CONST.__cfstring: 0xaa0
+-  __AUTH_CONST.__objc_const: 0x3e90
++  __AUTH_CONST.__objc_const: 0x3ed0
+   __AUTH_CONST.__auth_got: 0x1868
+   __AUTH.__data: 0x1a8
+   __DATA.__objc_ivar: 0xdc
+-  __DATA.__data: 0x29c0
++  __DATA.__data: 0x29d0
+   __DATA.__bss: 0x16ef0
+-  __DATA.__common: 0x50
++  __DATA.__common: 0x58
+   __DATA_DIRTY.__objc_data: 0xc38
+-  __DATA_DIRTY.__data: 0x7b38
++  __DATA_DIRTY.__data: 0x7b48
+   __DATA_DIRTY.__bss: 0x5d10
+   __DATA_DIRTY.__common: 0x1d8
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  Functions: 10532
+-  Symbols:   22664
++  Functions: 10534
++  Symbols:   22676
+   CStrings:  586
+ 
+Symbols:
++ _$s8CipherML10TokenCacheC13tokensForUser06demandfG04file11currentDate23testOnlyBeforeSaveWriteACSDySSSayAC06CachedC0VGG_SDySSAA14DemandEstimateVG10Foundation3URLVSgAP0K0VyYbcyACYbcSgtcfC
++ _$s8CipherML10TokenCacheC13tokensForUser06demandfG04file11currentDate23testOnlyBeforeSaveWriteACSDySSSayAC06CachedC0VGG_SDySSAA14DemandEstimateVG10Foundation3URLVSgAP0K0VyYbcyACYbcSgtcfCTj
++ _$s8CipherML10TokenCacheC13tokensForUser06demandfG04file11currentDate23testOnlyBeforeSaveWriteACSDySSSayAC06CachedC0VGG_SDySSAA14DemandEstimateVG10Foundation3URLVSgAP0K0VyYbcyACYbcSgtcfCTq
++ _$s8CipherML10TokenCacheC13tokensForUser06demandfG04file11currentDate23testOnlyBeforeSaveWriteACSDySSSayAC06CachedC0VGG_SDySSAA14DemandEstimateVG10Foundation3URLVSgAP0K0VyYbcyACYbcSgtcfc
++ _$s8CipherML10TokenCacheC13tokensForUser06demandfG04file11currentDate23testOnlyBeforeSaveWriteACSDySSSayAC06CachedC0VGG_SDySSAA14DemandEstimateVG10Foundation3URLVSgAP0K0VyYbcyACYbcSgtcfcfA0_
++ _$s8CipherML10TokenCacheC13tokensForUser06demandfG04file11currentDate23testOnlyBeforeSaveWriteACSDySSSayAC06CachedC0VGG_SDySSAA14DemandEstimateVG10Foundation3URLVSgAP0K0VyYbcyACYbcSgtcfcfA2_
++ _$s8CipherML10TokenCacheC13tokensForUser06demandfG04file11currentDate23testOnlyBeforeSaveWriteACSDySSSayAC06CachedC0VGG_SDySSAA14DemandEstimateVG10Foundation3URLVSgAP0K0VyYbcyACYbcSgtcfcfA2_AUyYbcfU_
++ _$s8CipherML10TokenCacheC23testOnlyBeforeSaveWriteyACYbcSgvg
++ _$s8CipherML10TokenCacheC23testOnlyBeforeSaveWriteyACYbcSgvpMV
++ _$s8CipherML10TokenCacheC23testOnlyBeforeSaveWriteyACYbcSgvpWvd
++ _$s8CipherML10TokenCacheC4file11currentDate23testOnlyBeforeSaveWriteAC10Foundation3URLV_AG0G0VyYbcyACYbcSgtcfC
++ _$s8CipherML10TokenCacheC4file11currentDate23testOnlyBeforeSaveWriteAC10Foundation3URLV_AG0G0VyYbcyACYbcSgtcfCTf4nnnd_n
++ _$s8CipherML10TokenCacheC4file11currentDate23testOnlyBeforeSaveWriteAC10Foundation3URLV_AG0G0VyYbcyACYbcSgtcfcfA0_
++ _$s8CipherML10TokenCacheC4file11currentDate23testOnlyBeforeSaveWriteAC10Foundation3URLV_AG0G0VyYbcyACYbcSgtcfcfA0_AKyYbcfU_
++ _$s8CipherML10TokenCacheC4saveyyKFyyYbKXEfU_
++ _$s8CipherML10TokenCacheC8saveLock017_83261207007594D2G14ED1815B21BCDBELL2os017OSAllocatedUnfairF0VyytGvpWvd
++ _$s8CipherML10TokenCacheCIeghg_SgWOe
++ _$s8CipherML10TokenCacheCIeghg_SgWOy
++ _$ss13ManagedBufferCyytSo16os_unfair_lock_sVGMR
++ _$ss13ManagedBufferCyytSo16os_unfair_lock_sVGMd
++ _symbolic _____yytG 2os21OSAllocatedUnfairLockV
++ _symbolic _____yyt_____G s13ManagedBufferCsRi__rlE So16os_unfair_lock_sV
++ _symbolic y_____YbcSg 8CipherML10TokenCacheC
+- _$s8CipherML10TokenCacheC13tokensForUser06demandfG04file11currentDateACSDySSSayAC06CachedC0VGG_SDySSAA14DemandEstimateVG10Foundation3URLVSgAO0K0VyYbctcfC
+- _$s8CipherML10TokenCacheC13tokensForUser06demandfG04file11currentDateACSDySSSayAC06CachedC0VGG_SDySSAA14DemandEstimateVG10Foundation3URLVSgAO0K0VyYbctcfCTj
+- _$s8CipherML10TokenCacheC13tokensForUser06demandfG04file11currentDateACSDySSSayAC06CachedC0VGG_SDySSAA14DemandEstimateVG10Foundation3URLVSgAO0K0VyYbctcfCTq
+- _$s8CipherML10TokenCacheC13tokensForUser06demandfG04file11currentDateACSDySSSayAC06CachedC0VGG_SDySSAA14DemandEstimateVG10Foundation3URLVSgAO0K0VyYbctcfc
+- _$s8CipherML10TokenCacheC13tokensForUser06demandfG04file11currentDateACSDySSSayAC06CachedC0VGG_SDySSAA14DemandEstimateVG10Foundation3URLVSgAO0K0VyYbctcfcfA0_
+- _$s8CipherML10TokenCacheC13tokensForUser06demandfG04file11currentDateACSDySSSayAC06CachedC0VGG_SDySSAA14DemandEstimateVG10Foundation3URLVSgAO0K0VyYbctcfcfA2_
+- _$s8CipherML10TokenCacheC13tokensForUser06demandfG04file11currentDateACSDySSSayAC06CachedC0VGG_SDySSAA14DemandEstimateVG10Foundation3URLVSgAO0K0VyYbctcfcfA2_ATyYbcfU_
+- _$s8CipherML10TokenCacheC4file11currentDateAC10Foundation3URLV_AF0G0VyYbctcfC
+- _$s8CipherML10TokenCacheC4file11currentDateAC10Foundation3URLV_AF0G0VyYbctcfCTf4nnd_n
+- _$s8CipherML10TokenCacheC4file11currentDateAC10Foundation3URLV_AF0G0VyYbctcfcfA0_
+- _$s8CipherML10TokenCacheC4file11currentDateAC10Foundation3URLV_AF0G0VyYbctcfcfA0_AJyYbcfU_
+```

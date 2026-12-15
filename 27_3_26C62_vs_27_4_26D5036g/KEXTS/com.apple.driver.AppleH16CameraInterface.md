@@ -1,0 +1,83 @@
+## com.apple.driver.AppleH16CameraInterface
+
+> `com.apple.driver.AppleH16CameraInterface`
+
+```diff
+
+-6.203.0.0.0
++6.301.1.0.0
+   __TEXT.__const: 0x3f8
+-  __TEXT.__cstring: 0x158d9
+-  __TEXT.__os_log: 0x11678
+-  __TEXT_EXEC.__text: 0x7fb08
++  __TEXT.__cstring: 0x15a28
++  __TEXT.__os_log: 0x1179a
++  __TEXT_EXEC.__text: 0x7fe9c
+   __TEXT_EXEC.__auth_stubs: 0xdc0
+   __DATA.__data: 0x1d0
+   __DATA.__common: 0x448
+
+   __DATA_CONST.__auth_got: 0x6e0
+   __DATA_CONST.__got: 0x120
+   __DATA_CONST.__auth_ptr: 0x10
+-  Functions: 1487
+-  Symbols:   3480
+-  CStrings:  1869
++  Functions: 1488
++  Symbols:   3485
++  CStrings:  1875
+ 
+Symbols:
++ __ZN13AppleH16CamIn19powerOffSecurePSRegER13PowerRegisterIjEj
++ __ZZL10ffw_callocmmE22kalloc_type_view_25468
++ __ZZL25ISPSACParams_replaceListsP12ISPSACParamsjE22kalloc_type_view_20741
++ __ZZL25ISPSACParams_replaceListsP12ISPSACParamsjE22kalloc_type_view_20742
++ __ZZL25ISPSACParams_replaceListsP12ISPSACParamsjE22kalloc_type_view_20746
++ __ZZL25ISPSACParams_replaceListsP12ISPSACParamsjE22kalloc_type_view_20747
++ __ZZL25ISPSACParams_replaceListsP12ISPSACParamsjE22kalloc_type_view_20754
++ __ZZL25ISPSACParams_replaceListsP12ISPSACParamsjE22kalloc_type_view_20755
++ __ZZL8ffw_freePvE22kalloc_type_view_25473
++ __ZZN13AppleH16CamIn19powerOffSecurePSRegER13PowerRegisterIjEjE11_os_log_fmt
++ __ZZN13AppleH16CamIn19powerOffSecurePSRegER13PowerRegisterIjEjE11_os_log_fmt_0
++ __ZZN13AppleH16CamIn22SendBCARDataToFirmwareEjE22kalloc_type_view_25583
++ __ZZN13AppleH16CamIn22SendBCARDataToFirmwareEjE22kalloc_type_view_25593
++ __ZZN13AppleH16CamIn22SendBCTRDataToFirmwareEjE22kalloc_type_view_25548
++ __ZZN13AppleH16CamIn22SendBCTRDataToFirmwareEjE22kalloc_type_view_25557
++ __ZZN13AppleH16CamIn24ISP_ForgetFirmware_gatedEvE11_os_log_fmt
++ __ZZN13AppleH16CamIn24ISP_ForgetFirmware_gatedEvE11_os_log_fmt_0
++ __ZZN13AppleH16CamIn26SendPhyEfuseDataToFirmwareEjE22kalloc_type_view_25642
++ __ZZN13AppleH16CamIn26SendPhyEfuseDataToFirmwareEjE22kalloc_type_view_25660
++ __ZZN13AppleH16CamIn27SendStrobeCalDataToFirmwareEjE22kalloc_type_view_25512
++ __ZZN13AppleH16CamIn27SendStrobeCalDataToFirmwareEjE22kalloc_type_view_25522
++ __ZZN13AppleH16CamIn39SendSphereExtendedStrokeRangeToFirmwareEjE22kalloc_type_view_25694
++ __ZZN13AppleH16CamIn39SendSphereExtendedStrokeRangeToFirmwareEjE22kalloc_type_view_25702
+- __ZZL10ffw_callocmmE22kalloc_type_view_25451
+- __ZZL25ISPSACParams_replaceListsP12ISPSACParamsjE22kalloc_type_view_20744
+- __ZZL25ISPSACParams_replaceListsP12ISPSACParamsjE22kalloc_type_view_20745
+- __ZZL25ISPSACParams_replaceListsP12ISPSACParamsjE22kalloc_type_view_20749
+- __ZZL25ISPSACParams_replaceListsP12ISPSACParamsjE22kalloc_type_view_20750
+- __ZZL25ISPSACParams_replaceListsP12ISPSACParamsjE22kalloc_type_view_20757
+- __ZZL25ISPSACParams_replaceListsP12ISPSACParamsjE22kalloc_type_view_20758
+- __ZZL8ffw_freePvE22kalloc_type_view_25456
+- __ZZN13AppleH16CamIn22SendBCARDataToFirmwareEjE22kalloc_type_view_25566
+- __ZZN13AppleH16CamIn22SendBCARDataToFirmwareEjE22kalloc_type_view_25576
+- __ZZN13AppleH16CamIn22SendBCTRDataToFirmwareEjE22kalloc_type_view_25531
+- __ZZN13AppleH16CamIn22SendBCTRDataToFirmwareEjE22kalloc_type_view_25540
+- __ZZN13AppleH16CamIn26SendPhyEfuseDataToFirmwareEjE22kalloc_type_view_25625
+- __ZZN13AppleH16CamIn26SendPhyEfuseDataToFirmwareEjE22kalloc_type_view_25643
+- __ZZN13AppleH16CamIn27SendStrobeCalDataToFirmwareEjE22kalloc_type_view_25495
+- __ZZN13AppleH16CamIn27SendStrobeCalDataToFirmwareEjE22kalloc_type_view_25505
+- __ZZN13AppleH16CamIn39SendSphereExtendedStrokeRangeToFirmwareEjE22kalloc_type_view_25677
+- __ZZN13AppleH16CamIn39SendSphereExtendedStrokeRangeToFirmwareEjE22kalloc_type_view_25685
+Functions:
+~ __ZN13AppleH16CamIn24DisableISPClocksAndPowerEv : 1892 -> 1796
+~ __ZN13AppleH16CamIn24ISP_ForgetFirmware_gatedEv : 1588 -> 2024
++ __ZN13AppleH16CamIn19powerOffSecurePSRegER13PowerRegisterIjEj
+CStrings:
++ "AppleH16CamIn:%s - Force-off of never powered-on firmware returned 0x%08X\n"
++ "AppleH16CamIn:%s - Loaded firmware was never powered on, forcing ISP off\n"
++ "AppleH16CamIn:%s - PS register offset 0x%08X off after %u retries\n"
++ "AppleH16CamIn:%s - PS register offset 0x%08X still on (0x%08X), retrying\n"
++ "ISP_ForgetFirmware_gated"
++ "powerOffSecurePSReg"
+```

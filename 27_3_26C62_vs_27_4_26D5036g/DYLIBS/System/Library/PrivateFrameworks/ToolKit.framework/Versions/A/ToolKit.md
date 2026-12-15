@@ -1,0 +1,207 @@
+## ToolKit
+
+> `/System/Library/PrivateFrameworks/ToolKit.framework/Versions/A/ToolKit`
+
+```diff
+
+-5206.0.6.501.0
+-  __TEXT.__text: 0x571990
++5301.0.1.0.0
++  __TEXT.__text: 0x578cc8
+   __TEXT.__objc_methlist: 0x488
+-  __TEXT.__const: 0x7f358
+-  __TEXT.__swift5_typeref: 0x15ac8
+-  __TEXT.__constg_swiftt: 0xfbf0
++  __TEXT.__const: 0x7f098
++  __TEXT.__swift5_typeref: 0x15d82
++  __TEXT.__constg_swiftt: 0xfbe0
+   __TEXT.__swift5_builtin: 0x62c
+-  __TEXT.__swift5_reflstr: 0xa647
+-  __TEXT.__swift5_fieldmd: 0x15174
++  __TEXT.__swift5_reflstr: 0xa637
++  __TEXT.__swift5_fieldmd: 0x150c4
+   __TEXT.__swift5_assocty: 0x2bb0
+-  __TEXT.__cstring: 0xa454
+-  __TEXT.__swift5_proto: 0x70b8
+-  __TEXT.__swift5_types: 0x19a4
+-  __TEXT.__swift5_capture: 0x56dc
++  __TEXT.__cstring: 0xa474
++  __TEXT.__swift5_proto: 0x7064
++  __TEXT.__swift5_types: 0x1990
++  __TEXT.__swift5_capture: 0x588c
+   __TEXT.__swift5_mpenum: 0x3f4
+   __TEXT.__swift5_protos: 0xa4
+   __TEXT.__swift_as_entry: 0xa10
+-  __TEXT.__swift_as_ret: 0xce4
+-  __TEXT.__swift_as_cont: 0x12d0
+-  __TEXT.__oslogstring: 0x65cc
+-  __TEXT.__unwind_info: 0x24530
+-  __TEXT.__eh_frame: 0x3d6ec
++  __TEXT.__swift_as_ret: 0xce0
++  __TEXT.__swift_as_cont: 0x12cc
++  __TEXT.__oslogstring: 0x660c
++  __TEXT.__unwind_info: 0x24a70
++  __TEXT.__eh_frame: 0x3df74
+   __TEXT.__objc_stubs: 0x0
+   __TEXT.__auth_stubs: 0x0
+   __TEXT.__objc_classname: 0x0
+
+   __DATA_CONST.__objc_classlist: 0x130
+   __DATA_CONST.__objc_protolist: 0xa0
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x12b0
++  __DATA_CONST.__objc_selrefs: 0x12c0
+   __DATA_CONST.__objc_protorefs: 0x50
+   __DATA_CONST.__got: 0x0
+-  __AUTH_CONST.__const: 0x32e18
+-  __AUTH_CONST.__objc_const: 0x2ac0
+-  __AUTH_CONST.__auth_got: 0x27f8
++  __AUTH_CONST.__const: 0x32dd8
++  __AUTH_CONST.__objc_const: 0x2b08
++  __AUTH_CONST.__auth_got: 0x2860
+   __AUTH.__objc_data: 0x508
+-  __AUTH.__data: 0x2de0
+-  __DATA.__data: 0xfc80
+-  __DATA.__bss: 0x90f70
++  __AUTH.__data: 0x2df0
++  __DATA.__data: 0xffe0
++  __DATA.__bss: 0x90cc0
+   __DATA.__common: 0x958
+   __DATA_DIRTY.__objc_data: 0x3e0
+-  __DATA_DIRTY.__data: 0x13f18
+-  __DATA_DIRTY.__bss: 0x4d580
+-  __DATA_DIRTY.__common: 0xa80
++  __DATA_DIRTY.__data: 0x13d18
++  __DATA_DIRTY.__bss: 0x4ce00
++  __DATA_DIRTY.__common: 0x980
+   - /System/Library/Frameworks/AppIntents.framework/Versions/A/AppIntents
+   - /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
+   - /System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics
+
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  Functions: 49782
+-  Symbols:   11358
+-  CStrings:  1959
++  Functions: 49805
++  Symbols:   11400
++  CStrings:  1961
+ 
+Symbols:
++ _OBJC_CLASS_$_LNAvailabilityChecker
++ __IVARS__TtC7ToolKitP33_7E9B70933D609B95BD0FFA6CB434854924LoggedRequestDescription
++ ___swift_closure_destructor.4Tm
++ ___swift_memcpy176_8
++ ___unnamed_13
++ _objc_msgSend$availableForCurrentPlatformVersion
++ _objc_msgSend$initWithAvailabilityAnnotations:
++ _symbolic Say_____G 7ToolKit26LinkActionIdentifierRecordV
++ _symbolic Say_____GIgo_ 7ToolKit06SystemA14ProtocolRecordV
++ _symbolic Say_____GIgo_ 7ToolKit14CategoryRecordV
++ _symbolic Say_____GIgo_ 7ToolKit18TypeCoercionRecordV
++ _symbolic Say_____GIgo_ 7ToolKit19SearchKeywordRecordV
++ _symbolic Say_____GIgo_ 7ToolKit21EnumerationCaseRecordV
++ _symbolic Say_____GIgo_ 7ToolKit24SystemTypeProtocolRecordV
++ _symbolic Say_____GIgo_ 7ToolKit26LinkActionIdentifierRecordV
++ _symbolic Say_____GIgo_ 7ToolKit28SampleInvocationPhraseRecordV
++ _symbolic Say_____GIgo_ 7ToolKit30ContainerMetadataSynonymRecordV
++ _symbolic Say___________tG 7ToolKit0A15ParameterRecordV AA0ac12LocalizationD0V
++ _symbolic _____ 7ToolKit24LoggedRequestDescription33_7E9B70933D609B95BD0FFA6CB4348549LLC
++ _symbolic _____Sg 7ToolKit06SystemA14ProtocolRecordV
++ _symbolic _____Sg 7ToolKit21EnumerationCaseRecordV
++ _symbolic _____Sg 7ToolKit24SystemTypeProtocolRecordV
++ _symbolic _____Sg 7ToolKit28SampleInvocationPhraseRecordV
++ _symbolic ___________t 12GRDBInternal3RowC 7ToolKit0C6RecordV
++ _symbolic ___________t 7ToolKit0A15ParameterRecordV AA0ac12LocalizationD0V
++ _symbolic ___________tSg 12GRDBInternal3RowC 7ToolKit10TypeRecordV
++ _symbolic ______p 12GRDBInternal10RowAdapterP
++ _symbolic _____ySSSay_____GG s17_NativeDictionaryV 7ToolKit11FetchedTypeV0E14EntityPropertyV
++ _symbolic _____ySSSay_____GG s17_NativeDictionaryV 7ToolKit18TypeCoercionRecordV
++ _symbolic _____ySSSay_____GG s17_NativeDictionaryV 7ToolKit21EnumerationCaseRecordV
++ _symbolic _____ySSSay_____GG s17_NativeDictionaryV 7ToolKit24SystemTypeProtocolRecordV
++ _symbolic _____ySS_______ptG s23_ContiguousArrayStorageC 12GRDBInternal10RowAdapterP
++ _symbolic _____y_____G 12GRDBInternal12RecordCursorC 7ToolKit012TypeCoercionB0V
++ _symbolic _____y_____G 12GRDBInternal12RecordCursorC 7ToolKit013SearchKeywordB0V
++ _symbolic _____y_____G 12GRDBInternal12RecordCursorC 7ToolKit015EnumerationCaseB0V
++ _symbolic _____y_____G 12GRDBInternal12RecordCursorC 7ToolKit018SystemTypeProtocolB0V
++ _symbolic _____y_____G 12GRDBInternal12RecordCursorC 7ToolKit020LinkActionIdentifierB0V
++ _symbolic _____y_____G 12GRDBInternal12RecordCursorC 7ToolKit022SampleInvocationPhraseB0V
++ _symbolic _____y_____G 12GRDBInternal12RecordCursorC 7ToolKit024ContainerMetadataSynonymB0V
++ _symbolic _____y_____G 12GRDBInternal12RecordCursorC 7ToolKit06Systemd8ProtocolB0V
++ _symbolic _____y_____G 12GRDBInternal12RecordCursorC 7ToolKit08CategoryB0V
++ _symbolic _____y_____G 12GRDBInternal21QueryInterfaceRequestV 7ToolKit0E15ParameterRecordV
++ _symbolic _____y_____G 12GRDBInternal21QueryInterfaceRequestV 7ToolKit14CategoryRecordV
++ _symbolic _____y_____G 12GRDBInternal21QueryInterfaceRequestV 7ToolKit19SearchKeywordRecordV
++ _symbolic _____y_____G 12GRDBInternal21QueryInterfaceRequestV 7ToolKit22SampleInvocationRecordV
++ _symbolic _____y_____G 12GRDBInternal21QueryInterfaceRequestV 7ToolKit28SampleInvocationPhraseRecordV
++ _symbolic _____y_____G 7ToolKit24LoggedRequestDescription33_7E9B70933D609B95BD0FFA6CB4348549LLC AA019TypeDefinitionQueryD0C
++ _symbolic _____y_____G 7ToolKit24LoggedRequestDescription33_7E9B70933D609B95BD0FFA6CB4348549LLC AA022TriggerDefinitionQueryD0C
++ _symbolic _____y_____G 7ToolKit24LoggedRequestDescription33_7E9B70933D609B95BD0FFA6CB4348549LLC AA024ContainerDefinitionQueryD0C
++ _symbolic _____y_____G 7ToolKit24LoggedRequestDescription33_7E9B70933D609B95BD0FFA6CB4348549LLC AA0a15DefinitionQueryD0C
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 7ToolKit06SystemD14ProtocolRecordV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 7ToolKit07FetchedD0V
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 7ToolKit0D6RecordV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 7ToolKit10TypeRecordV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 7ToolKit11FetchedTypeV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 7ToolKit11FetchedTypeV0F14EntityPropertyV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 7ToolKit14CategoryRecordV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 7ToolKit18TypeCoercionRecordV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 7ToolKit19SearchKeywordRecordV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 7ToolKit21EnumerationCaseRecordV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 7ToolKit23FetchedSampleInvocationV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 7ToolKit24FetchedContainerMetadataV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 7ToolKit24SystemTypeProtocolRecordV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 7ToolKit26LinkActionIdentifierRecordV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 7ToolKit27FetchedLinkActionIdentifierV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 7ToolKit28SampleInvocationPhraseRecordV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 7ToolKit30ContainerMetadataSynonymRecordV
++ _symbolic _____y_____Say_____GG s17_NativeDictionaryV s5Int64V 7ToolKit06SystemD14ProtocolRecordV
++ _symbolic _____y_____Say_____GG s17_NativeDictionaryV s5Int64V 7ToolKit14CategoryRecordV
++ _symbolic _____y_____Say_____GG s17_NativeDictionaryV s5Int64V 7ToolKit19SearchKeywordRecordV
++ _symbolic _____y_____Say_____GG s17_NativeDictionaryV s5Int64V 7ToolKit23FetchedSampleInvocationV
++ _symbolic _____y_____Say_____GG s17_NativeDictionaryV s5Int64V 7ToolKit24FetchedContainerMetadataV
++ _symbolic _____y_____Say_____GG s17_NativeDictionaryV s5Int64V 7ToolKit26LinkActionIdentifierRecordV
++ _symbolic _____y_____Say_____GG s17_NativeDictionaryV s5Int64V 7ToolKit28SampleInvocationPhraseRecordV
++ _symbolic _____y_____Say_____GG s17_NativeDictionaryV s5Int64V 7ToolKit30ContainerMetadataSynonymRecordV
++ _symbolic _____y_____Say___________tGG s17_NativeDictionaryV s5Int64V 7ToolKit0D15ParameterRecordV AE0df12LocalizationG0V
++ _symbolic _____y___________tG s23_ContiguousArrayStorageC 7ToolKit0D15ParameterRecordV AC0df12LocalizationG0V
+- ___swift_memcpy266_8
+- _associated conformance 7ToolKit07FetchedA9ParameterV0cA4InfoV0c7MinimalaE0V10CodingKeys33_8C8B21FA522417200CFC2ACA6E11D7E7LLOSHAASQ
+- _associated conformance 7ToolKit07FetchedA9ParameterV0cA4InfoV0c7MinimalaE0V10CodingKeys33_8C8B21FA522417200CFC2ACA6E11D7E7LLOs0G3KeyAAs23CustomStringConvertible
+- _associated conformance 7ToolKit07FetchedA9ParameterV0cA4InfoV0c7MinimalaE0V10CodingKeys33_8C8B21FA522417200CFC2ACA6E11D7E7LLOs0G3KeyAAs28CustomDebugStringConvertible
+- _associated conformance 7ToolKit07FetchedA9ParameterV0cA4InfoV0c9ContainerE0V10CodingKeys33_8C8B21FA522417200CFC2ACA6E11D7E7LLOSHAASQ
+- _associated conformance 7ToolKit07FetchedA9ParameterV0cA4InfoV0c9ContainerE0V10CodingKeys33_8C8B21FA522417200CFC2ACA6E11D7E7LLOs0G3KeyAAs23CustomStringConvertible
+- _associated conformance 7ToolKit07FetchedA9ParameterV0cA4InfoV0c9ContainerE0V10CodingKeys33_8C8B21FA522417200CFC2ACA6E11D7E7LLOs0G3KeyAAs28CustomDebugStringConvertible
+- _associated conformance 7ToolKit07FetchedA9ParameterV0cA4InfoV10CodingKeys33_8C8B21FA522417200CFC2ACA6E11D7E7LLOSHAASQ
+- _associated conformance 7ToolKit07FetchedA9ParameterV0cA4InfoV10CodingKeys33_8C8B21FA522417200CFC2ACA6E11D7E7LLOs0F3KeyAAs23CustomStringConvertible
+- _associated conformance 7ToolKit07FetchedA9ParameterV0cA4InfoV10CodingKeys33_8C8B21FA522417200CFC2ACA6E11D7E7LLOs0F3KeyAAs28CustomDebugStringConvertible
+- _symbolic _____ 7ToolKit07FetchedA9ParameterV0cA4InfoV
+- _symbolic _____ 7ToolKit07FetchedA9ParameterV0cA4InfoV0c7MinimalaE0V
+- _symbolic _____ 7ToolKit07FetchedA9ParameterV0cA4InfoV0c7MinimalaE0V10CodingKeys33_8C8B21FA522417200CFC2ACA6E11D7E7LLO
+- _symbolic _____ 7ToolKit07FetchedA9ParameterV0cA4InfoV0c9ContainerE0V
+- _symbolic _____ 7ToolKit07FetchedA9ParameterV0cA4InfoV0c9ContainerE0V10CodingKeys33_8C8B21FA522417200CFC2ACA6E11D7E7LLO
+- _symbolic _____ 7ToolKit07FetchedA9ParameterV0cA4InfoV10CodingKeys33_8C8B21FA522417200CFC2ACA6E11D7E7LLO
+- _symbolic _____Sg 7ToolKit11FetchedTypeV
+- _symbolic _____Sg 7ToolKit14FetchedTriggerV
+- _symbolic _____y_____G s22KeyedDecodingContainerV 7ToolKit07FetchedD9ParameterV0fD4InfoV0f7MinimaldH0V10CodingKeys33_8C8B21FA522417200CFC2ACA6E11D7E7LLO
+- _symbolic _____y_____G s22KeyedDecodingContainerV 7ToolKit07FetchedD9ParameterV0fD4InfoV0fcH0V10CodingKeys33_8C8B21FA522417200CFC2ACA6E11D7E7LLO
+- _symbolic _____y_____G s22KeyedDecodingContainerV 7ToolKit07FetchedD9ParameterV0fD4InfoV10CodingKeys33_8C8B21FA522417200CFC2ACA6E11D7E7LLO
+- _symbolic _____y__________G 12GRDBInternal18HasManyAssociationV 7ToolKit0E15ParameterRecordV AD016SampleInvocationH0V
+- _symbolic _____y__________G 12GRDBInternal18HasManyAssociationV 7ToolKit0E6RecordV AD016SampleInvocationG0V
+- _symbolic _____y__________G 12GRDBInternal18HasManyAssociationV 7ToolKit0E6RecordV AD020LinkActionIdentifierG0V
+- _symbolic _____y__________G 12GRDBInternal18HasManyAssociationV 7ToolKit0E6RecordV AD06Systeme8ProtocolG0V
+- _symbolic _____y__________G 12GRDBInternal18HasManyAssociationV 7ToolKit0E6RecordV AD0e9ParameterG0V
+- _symbolic _____y__________G 12GRDBInternal18HasManyAssociationV 7ToolKit10TypeRecordV AD014EntityPropertyH0V
+- _symbolic _____y__________G 12GRDBInternal18HasManyAssociationV 7ToolKit10TypeRecordV AD015EnumerationCaseH0V
+- _symbolic _____y__________G 12GRDBInternal18HasManyAssociationV 7ToolKit10TypeRecordV AD06Systemg8ProtocolH0V
+- _symbolic _____y__________G 12GRDBInternal18HasManyAssociationV 7ToolKit10TypeRecordV AD0g8CoercionH0V
+- _symbolic _____y__________G 12GRDBInternal18HasManyAssociationV 7ToolKit22SampleInvocationRecordV AD0gh6PhraseI0V
+- _symbolic _____y__________G 12GRDBInternal20BelongsToAssociationV 7ToolKit0E15ParameterRecordV AD0eH0V
+- _type_layout_string 7ToolKit07FetchedA9ParameterV0cA4InfoV
+- _type_layout_string 7ToolKit07FetchedA9ParameterV0cA4InfoV0c9ContainerE0V
+- _type_layout_string 7ToolKit0A21DatabaseProtobufArrayVyAA31ParameterRelationshipDefinitionVG
+CStrings:
++ "SELECT c.*, l.*, a.* FROM "
++ "refuse: tool=%{public}s requirement=linkUnavailable"
+```
