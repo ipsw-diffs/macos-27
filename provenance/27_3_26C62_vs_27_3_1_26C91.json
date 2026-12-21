@@ -1,0 +1,121 @@
+{
+  "catalog_commit": "eff1baf9d605b50b9135388f52448fb5d9feed19",
+  "discovery": {
+    "anchor": {
+      "appledb_path": "osFiles/macOS/26x - 27.x/26A428.json",
+      "beta": false,
+      "build": "26A428",
+      "metadata_source": "appledb",
+      "rc": false,
+      "released": "2026-09-14T00:00:00Z",
+      "source": {
+        "input": "UniversalMac_27.0_26A428_Restore.ipsw",
+        "kind": "ipsw",
+        "sha256": "2a5d3c695d501022b7fad9adaffcf2627bcb867d993fb5662dcd41bac99a2836",
+        "size": 26626436228,
+        "url": "https://updates.cdn-apple.com/2026FallFCS/afcfc88e-bbe6-44bf-a5da-07c56eebc06c/UniversalMac_27.0_26A428_Restore.ipsw"
+      },
+      "version": "27.0"
+    },
+    "appledb": {
+      "commit": "05f8cf79e9c603529a8f4eeb5d718f4c46e7d486",
+      "repository": "https://github.com/littlebyteorg/appledb"
+    },
+    "appledb_platform": "macOS",
+    "device": "Mac18,5",
+    "edges": [
+      {
+        "from": {
+          "appledb_path": "osFiles/macOS/26x - 27.x/26C62.json",
+          "beta": false,
+          "build": "26C62",
+          "metadata_source": "appledb",
+          "rc": false,
+          "released": "2026-12-14T00:00:00Z",
+          "source": {
+            "input": "UniversalMac_27.3_26C62_Restore.ipsw",
+            "kind": "ipsw",
+            "sha256": "4a7db30fe135832b8955753c21722894324640f6cf772a5cb7522cda31d9cb87",
+            "size": 25967679363,
+            "url": "https://updates.cdn-apple.com/2026FallFCS/4686dae0-e307-41d0-91de-505318423d84/UniversalMac_27.3_26C62_Restore.ipsw"
+          },
+          "version": "27.3"
+        },
+        "kind": "ipsw",
+        "to": {
+          "appledb_path": "osFiles/macOS/26x - 27.x/26C91.json",
+          "beta": false,
+          "build": "26C91",
+          "metadata_source": "appledb",
+          "rc": false,
+          "released": "2026-12-21T00:00:00Z",
+          "source": {
+            "input": "UniversalMac_27.3.1_26C91_Restore.ipsw",
+            "kind": "ipsw",
+            "sha256": "92b0957141a4685d6beed7c9b8c58b2384ca18c28c3bac627b0aa9e0c45845e8",
+            "size": 25731481818,
+            "url": "https://updates.cdn-apple.com/2026FallFCS/b4fd2908-58c9-4027-b19b-0a631089ba22/UniversalMac_27.3.1_26C91_Restore.ipsw"
+          },
+          "version": "27.3.1"
+        }
+      }
+    ],
+    "latest": {
+      "appledb_path": "osFiles/macOS/26x - 27.x/26C91.json",
+      "beta": false,
+      "build": "26C91",
+      "metadata_source": "appledb",
+      "rc": false,
+      "released": "2026-12-21T00:00:00Z",
+      "source": {
+        "input": "UniversalMac_27.3.1_26C91_Restore.ipsw",
+        "kind": "ipsw",
+        "sha256": "92b0957141a4685d6beed7c9b8c58b2384ca18c28c3bac627b0aa9e0c45845e8",
+        "size": 25731481818,
+        "url": "https://updates.cdn-apple.com/2026FallFCS/b4fd2908-58c9-4027-b19b-0a631089ba22/UniversalMac_27.3.1_26C91_Restore.ipsw"
+      },
+      "version": "27.3.1"
+    },
+    "major_version": 27,
+    "pallas": {
+      "deferred": [],
+      "queried": false,
+      "used": []
+    },
+    "platform": "macOS",
+    "schema_version": 2,
+    "source_inventory": {
+      "observed": 16,
+      "selected": 3
+    },
+    "status": "candidate",
+    "track_id": "macos-27"
+  },
+  "generator": {
+    "name": "ipsw",
+    "version": "Version: 3.1.763, BuildCommit: ab0a547e4efc722ec57eff055acf183dc29a1a9f"
+  },
+  "inputs": [
+    {
+      "role": "previous",
+      "sha256": "4a7db30fe135832b8955753c21722894324640f6cf772a5cb7522cda31d9cb87",
+      "size": 25967679363,
+      "url": "https://updates.cdn-apple.com/2026FallFCS/4686dae0-e307-41d0-91de-505318423d84/UniversalMac_27.3_26C62_Restore.ipsw"
+    },
+    {
+      "role": "next",
+      "sha256": "92b0957141a4685d6beed7c9b8c58b2384ca18c28c3bac627b0aa9e0c45845e8",
+      "size": 25731481818,
+      "url": "https://updates.cdn-apple.com/2026FallFCS/b4fd2908-58c9-4027-b19b-0a631089ba22/UniversalMac_27.3.1_26C91_Restore.ipsw"
+    }
+  ],
+  "schema_version": 1,
+  "signatures": {
+    "commit": "81178cfe6c8869612ef092f6471fce3e17d95b20",
+    "repository": "https://github.com/blacktop/symbolicator"
+  },
+  "source_commit": "717cf5f2031da3651f0dc0ce6110099d22cc5963",
+  "source_tag": "payload/27_3_26C62_vs_27_3_1_26C91",
+  "workflow_commit": "025c5d3d7f3660a698fabbd4ac2dfabe9a6341bc",
+  "workflow_run": "https://github.com/ipsw-diffs/macos-27/actions/runs/50881054894"
+}
