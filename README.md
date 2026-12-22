@@ -36,6 +36,7 @@ release sequence is implied.
 | `Mac18,5` | [27.3 (26C60) → 27.3 (26C62)](diffs/27_3_26C60_vs_27_3_26C62/README.md) | [provenance](manifests/27_3_26C60_vs_27_3_26C62.json) |
 | `Mac18,5` | [27.3 (26C62) → 27.3.1 (26C91)](diffs/27_3_26C62_vs_27_3_1_26C91/README.md) | [provenance](manifests/27_3_26C62_vs_27_3_1_26C91.json) |
 | `Mac18,5` | [27.3 (26C62) → 27.4 (26D5036g)](diffs/27_3_26C62_vs_27_4_26D5036g/README.md) | [provenance](manifests/27_3_26C62_vs_27_4_26D5036g.json) |
+| `Mac18,5` | [27.4 (26D5036g) → 27.4 (26D5036l)](diffs/27_4_26D5036g_vs_27_4_26D5036l/README.md) | [provenance](manifests/27_4_26D5036g_vs_27_4_26D5036l.json) |
 
 ## Layout and integrity
 
